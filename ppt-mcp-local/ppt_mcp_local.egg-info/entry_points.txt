@@ -1,0 +1,2 @@
+[console_scripts]
+ppt-mcp = src.server:main

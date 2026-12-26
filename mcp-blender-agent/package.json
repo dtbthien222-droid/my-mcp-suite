@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "@pobruno/blender-agent": "^0.1.1"
+  }
+}

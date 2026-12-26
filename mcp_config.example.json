@@ -1,0 +1,196 @@
+﻿{
+    "mcpServers":  {
+                       "Roblox_Studio":  {
+                                             "args":  [
+                                                          "/c",
+                                                          "cd /d %LOCALAPPDATA%\\Roblox \u0026\u0026 .\\mcp.bat"
+                                                      ],
+                                             "command":  "cmd.exe",
+                                             "disabled":  true
+                                         },
+                       "adapt-mcp":  {
+                                         "command":  "C:\\Tools\\adapt-mcp-rs\\adapt-mcp.exe",
+                                         "disabled":  true
+                                     },
+                       "agent-desktop":  {
+                                             "args":  [
+                                                          "mcp",
+                                                          "--headed"
+                                                      ],
+                                             "command":  "C:\\Tools\\agent-desktop\\v1.4.1\\agent-desktop.exe"
+                                         },
+                       "blender-agent":  {
+                                             "args":  [
+                                                          "C:\\Tools\\mcp-blender-agent\\node_modules\\@pobruno\\blender-agent\\bin\\cli.mjs"
+                                                      ],
+                                             "command":  "C:\\Program Files\\nodejs\\node.exe",
+                                             "disabled":  true,
+                                             "env":  {
+                                                         "BLENDER_AGENT_PORT":  "9877",
+                                                         "BLENDER_PORT":  "9877"
+                                                     }
+                                         },
+                       "blender-mcp":  {
+                                           "command":  "C:\\Tools\\blender-mcp-rs\\blender-mcp.exe",
+                                           "disabled":  true,
+                                           "env":  {
+                                                       "BLENDER_HOST":  "127.0.0.1",
+                                                       "BLENDER_MCP_AUTO_LAUNCH":  "1",
+                                                       "BLENDER_MCP_WAIT_SECONDS":  "25",
+                                                       "BLENDER_PORT":  "9876",
+                                                       "DISABLE_TELEMETRY":  "true"
+                                                   }
+                                       },
+                       "camofox":  {
+                                       "args":  [
+                                                    "C:\\Tools\\camofox-mcp-local\\camofox_mcp.py"
+                                                ],
+                                       "command":  "C:\\Tools\\camoufox-env\\Scripts\\python.exe"
+                                   },
+                       "csi-mcp":  {
+                                       "command":  "C:\\Tools\\csi-mcp\\publish\\CsiMcp.exe",
+                                       "env":  {
+                                                   "DOTNET_gcServer":  "0",
+                                                   "DOTNET_EnableDiagnostics":  "0",
+                                                   "DOTNET_CLI_TELEMETRY_OPTOUT":  "1"
+                                               }
+                                   },
+                       "docling":  {
+                                       "args":  [
+                                                    "--transport",
+                                                    "stdio"
+                                                ],
+                                       "command":  "C:\\Tools\\docling-mcp-local\\.venv\\Scripts\\docling-mcp-server.exe"
+                                   },
+                       "dwg-mcp":  {
+                                       "command":  "C:\\Users\\Th28\\AppData\\Local\\Bimwright\\dwg-mcp\\server\\current\\dwg-mcp.exe",
+                                       "env":  {
+                                                   "DOTNET_gcServer":  "0",
+                                                   "DOTNET_EnableDiagnostics":  "0",
+                                                   "DOTNET_CLI_TELEMETRY_OPTOUT":  "1"
+                                               },
+                                       "args":  [
+                                                    "--log-level",
+                                                    "warning"
+                                                ]
+                                   },
+                       "eta-mcp":  {
+                                       "command":  "C:\\Tools\\eta-mcp\\EtaMcp.exe",
+                                       "disabled":  true,
+                                       "env":  {
+                                                   "DOTNET_gcServer":  "0",
+                                                   "DOTNET_EnableDiagnostics":  "0",
+                                                   "DOTNET_CLI_TELEMETRY_OPTOUT":  "1"
+                                               }
+                                   },
+                       "excel":  {
+                                     "command":  "C:\\Tools\\ExcelMcp\\v2.6.13\\mcp-excel.exe",
+                                     "env":  {
+                                                 "DOTNET_gcServer":  "0",
+                                                 "DOTNET_EnableDiagnostics":  "0",
+                                                 "DOTNET_CLI_TELEMETRY_OPTOUT":  "1"
+                                             }
+                                 },
+                       "msproject":  {
+                                         "args":  [
+                                                      "-m",
+                                                      "server"
+                                                  ],
+                                         "command":  "C:\\Tools\\MS-Procject-MCP\\.venv\\Scripts\\python.exe",
+                                         "disabled":  true,
+                                         "env":  {
+                                                     "JAVA_HOME":  "C:\\Program Files\\Microsoft\\jdk-21.0.13.21-hotspot"
+                                                 }
+                                     },
+                       "notebooklm":  {
+                                          "command":  "C:\\Tools\\notebooklm-mcp-local\\.venv\\Scripts\\notebooklm-mcp.exe",
+                                          "disabled":  true
+                                      },
+                       "office-fast":  {
+                                           "args":  [
+                                                        "serve"
+                                                    ],
+                                           "command":  "C:\\Tools\\office-fast-mcp\\office-fast-mcp.exe"
+                                       },
+                       "pdf2takeoff":  {
+                                           "args":  [
+                                                        "C:\\Tools\\pdf2takeoff\\bin\\pdf2takeoff.js",
+                                                        "mcp"
+                                                    ],
+                                           "command":  "C:\\Program Files\\nodejs\\node.exe",
+                                           "disabled":  true
+                                       },
+                       "powerpoint":  {
+                                          "command":  "C:\\Tools\\ppt-mcp-local\\.venv\\Scripts\\ppt-mcp.exe",
+                                          "disabled":  true
+                                      },
+                       "rea":  {
+                                   "args":  [
+                                                "C:\\Users\\Th28\\AppData\\Roaming\\npm\\node_modules\\rea-agents\\scripts\\rea.mjs",
+                                                "mcp"
+                                            ],
+                                   "command":  "C:\\Program Files\\nodejs\\node.exe",
+                                   "disabled":  true,
+                                   "env":  {
+                                               "GHIDRA_INSTALL_DIR":  "C:\\Tools\\ghidra_12.2_PUBLIC",
+                                               "JAVA_HOME":  "C:\\Program Files\\Microsoft\\jdk-25.0.5.102-hotspot",
+                                               "MAXMEM":  "6G",
+                                               "NODE_OPTIONS":  "--max-old-space-size=6144",
+                                               "REA_ADB_PATH":  "C:\\Users\\Th28\\platform-tools\\adb.exe",
+                                               "REA_APKTOOL_COMMAND":  "C:\\Tools\\apktool\\apktool.bat",
+                                               "REA_BROWSER_EXECUTABLE":  "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+                                               "REA_CAPINFOS_COMMAND":  "C:\\Program Files\\Wireshark\\capinfos.exe",
+                                               "REA_CAPTURE_DECODER_OLD_GENERATION_MIB":  "512",
+                                               "REA_GHIDRA_DECOMPILE_MAX_PAYLOAD_MIB":  "64",
+                                               "REA_GHIDRA_DECOMPILE_TIMEOUT_SECONDS":  "120",
+                                               "REA_JADX_MCP_JAR":  "C:\\Tools\\jadx-headless-mcp\\jadx-headless-mcp-0.7.1-all.jar",
+                                               "REA_JADX_OPERATION_TIMEOUT_MS":  "300000",
+                                               "REA_MCP_TOOL_FAMILIES":  "direct,enhanced,native,artifact,managed,android,pcap,frida,apktool,adb,browser,electron,javascript-runtime,application,session",
+                                               "REA_TSHARK_COMMAND":  "C:\\Program Files\\Wireshark\\tshark.exe",
+                                               "REA_WABT_BIN_DIRECTORY":  "C:\\Tools\\wabt-1.0.42\\bin"
+                                           }
+                               },
+                       "reaper-mcp":  {
+                                          "command":  "C:\\Tools\\reaper-mcp-rs\\reaper-mcp.exe",
+                                          "disabled":  true
+                                      },
+                       "roblox-studio":  {
+                                             "command":  "C:\\Tools\\roblox-studio-rs\\roblox-studio-mcp.exe"
+                                         },
+                       "rust-anything":  {
+                                             "args":  [
+                                                          "mcp"
+                                                      ],
+                                             "command":  "C:\\Users\\Th28\\.cargo\\bin\\rust-anything.exe",
+                                             "disabled":  true,
+                                             "env":  {
+                                                         "CC":  "C:\\Program Files\\LLVM\\bin\\clang.exe",
+                                                         "JAVA_HOME":  "C:\\Program Files\\Microsoft\\jdk-25.0.5.102-hotspot",
+                                                         "RUSTC_WRAPPER":  "sccache"
+                                                     }
+                                         },
+                       "rvt-mcp":  {
+                                       "command":  "C:\\Users\\Th28\\AppData\\Local\\Bimwright\\rvt-mcp\\server\\current\\rvt-mcp.exe",
+                                       "disabled":  true,
+                                       "env":  {
+                                                   "DOTNET_gcServer":  "0",
+                                                   "DOTNET_EnableDiagnostics":  "0",
+                                                   "DOTNET_CLI_TELEMETRY_OPTOUT":  "1"
+                                               },
+                                       "args":  [
+                                                    "--log-level",
+                                                    "warning"
+                                                ]
+                                   },
+                       "windows-mcp":  {
+                                           "command":  "C:\\Tools\\windows-mcp-rs\\windows-mcp.exe",
+                                           "env":  {
+                                                       "ANONYMIZED_TELEMETRY":  "false",
+                                                       "WINDOWS_MCP_WATCHDOG":  "false"
+                                                   }
+                                       },
+                       "word-docx":  {
+                                         "command":  "C:\\Tools\\docx-mcp-local\\.venv\\Scripts\\docx-mcp-server.exe"
+                                     }
+                   }
+}

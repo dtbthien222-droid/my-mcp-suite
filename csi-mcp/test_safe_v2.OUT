@@ -1,0 +1,40 @@
+
+
+ SAFE Post-Tensioning 64-bit 23.1.1 Build 3431 (Analysis Build 9999/64)         
+ File: C:\Tools\csi-mcp\test_safe_v2.OUT                                        
+                                                                     
+                                                                       
+
+ D I S P L A C E M E N T   D E G R E E S   O F   F R E E D O M
+
+         (A) = Active DOF, equilibrium equation
+         (-) = Restrained DOF, reaction computed
+         (+) = Constrained DOF
+         (>) = External substructure DOF
+         ( ) = Null DOF
+
+  JOINTS              UX  UY  UZ  RX  RY  RZ
+       5 TO      12    A   A   A   A   A   A
+      13 TO      14    -   -   -   -   -   -
+      15               A   A   A   A   A   A
+      16 TO      17    -   -   -   -   -   -
+      18               A   A   A   A   A   A
+      19               -   -   -   -   -   -
+      20               A   A   A   A   A   A
+      21               -   -   -   -   -   -
+      22               A   A   A   A   A   A
+      23 TO      24    -   -   -   -   -   -
+      25               A   A   A   A   A   A
+      26               -   -   -   -   -   -
+      27 TO    ~261    A   A   A   A   A   A
+
+ D I S P L A C E M E N T   D E G R E E S   O F   F R E E D O M
+
+         (A) = Active DOF, equilibrium equation
+         (-) = Restrained DOF, reaction computed
+         (+) = Constrained DOF
+         (>) = External substructure DOF
+         ( ) = Null DOF
+
+  JOINTS              UX  UY  UZ  RX  RY  RZ
+       5 TO    ~261    A   A   A   A   A   A

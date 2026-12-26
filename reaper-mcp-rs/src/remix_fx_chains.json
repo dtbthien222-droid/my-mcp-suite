@@ -1,0 +1,125 @@
+{
+  "vocal_remix": [
+    {
+      "fx_name": "ReaEQ (Cockos)",
+      "params": []
+    },
+    {
+      "fx_name": "ReaComp (Cockos)",
+      "params": [
+        {
+          "param_name": "Thresh",
+          "value": 0.7
+        },
+        {
+          "param_name": "Ratio",
+          "value": 0.18
+        }
+      ]
+    },
+    {
+      "fx_name": "ReaDelay (Cockos)",
+      "params": [
+        {
+          "param_name": "Wet",
+          "value": 0.25
+        }
+      ]
+    }
+  ],
+  "bass_punch": [
+    {
+      "fx_name": "ReaEQ (Cockos)",
+      "params": []
+    },
+    {
+      "fx_name": "ReaComp (Cockos)",
+      "params": [
+        {
+          "param_name": "Thresh",
+          "value": 0.72
+        },
+        {
+          "param_name": "Ratio",
+          "value": 0.2
+        }
+      ]
+    }
+  ],
+  "kick_tight": [
+    {
+      "fx_name": "ReaEQ (Cockos)",
+      "params": []
+    },
+    {
+      "fx_name": "ReaComp (Cockos)",
+      "params": [
+        {
+          "param_name": "Thresh",
+          "value": 0.75
+        },
+        {
+          "param_name": "Ratio",
+          "value": 0.22
+        }
+      ]
+    }
+  ],
+  "master_club": [
+    {
+      "fx_name": "ReaEQ (Cockos)",
+      "params": []
+    },
+    {
+      "fx_name": "ReaComp (Cockos)",
+      "params": [
+        {
+          "param_name": "Thresh",
+          "value": 0.85
+        },
+        {
+          "param_name": "Ratio",
+          "value": 0.12
+        }
+      ]
+    },
+    {
+      "fx_name": "ReaLimit (Cockos)",
+      "params": [
+        {
+          "param_name": "Threshold",
+          "value": 0.9
+        },
+        {
+          "param_name": "Ceiling",
+          "value": 0.95
+        }
+      ]
+    }
+  ],
+  "master_lofi": [
+    {
+      "fx_name": "ReaEQ (Cockos)",
+      "params": []
+    },
+    {
+      "fx_name": "ReaLimit (Cockos)",
+      "params": [
+        {
+          "param_name": "Threshold",
+          "value": 0.88
+        },
+        {
+          "param_name": "Ceiling",
+          "value": 0.92
+        }
+      ]
+    }
+  ],
+  "buildup_filter_sweep": [
+    {
+      "fx_name": "ReaEQ (Cockos)",
+      "params": []
+    }
+  ]
+}

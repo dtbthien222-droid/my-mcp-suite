@@ -1,0 +1,156 @@
+{
+  "generated_by": "ToolsListSnapshotTests",
+  "tool_count": 4,
+  "tools": [
+    {
+      "name": "revit_delete_code_module",
+      "description_hash": "sha256:614c7bf87181dffe6e2497c4fc0f14f77993c8965f4d9fdaade8a21440569254",
+      "inputSchema": {
+        "properties": {
+          "expected_hash": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "name",
+          "expected_hash"
+        ],
+        "type": "object"
+      },
+      "annotations": {
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false,
+        "readOnlyHint": false
+      }
+    },
+    {
+      "name": "revit_list_code_modules",
+      "description_hash": "sha256:107ea691c58efa279453f0897e19ecb7e88cd7729b154c420e75a56d850b8f6c",
+      "inputSchema": {
+        "properties": {
+          "include_code": {
+            "default": false,
+            "type": "boolean"
+          },
+          "limit": {
+            "default": 100,
+            "type": "integer"
+          },
+          "name_filter": {
+            "default": "",
+            "type": "string"
+          },
+          "start_index": {
+            "default": 0,
+            "type": "integer"
+          }
+        },
+        "type": "object"
+      },
+      "annotations": {
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false,
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "revit_save_code_module",
+      "description_hash": "sha256:9736419e3126571672091bca3c30b3a694ea165fa270200d0b980c872cb613b8",
+      "inputSchema": {
+        "properties": {
+          "code": {
+            "type": "string"
+          },
+          "description": {
+            "default": "",
+            "type": "string"
+          },
+          "expected_hash": {
+            "default": null,
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "requires": {
+            "default": null,
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          }
+        },
+        "required": [
+          "name",
+          "code"
+        ],
+        "type": "object"
+      },
+      "annotations": {
+        "destructiveHint": true,
+        "idempotentHint": false,
+        "openWorldHint": false,
+        "readOnlyHint": false
+      }
+    },
+    {
+      "name": "revit_send_code_to_revit",
+      "description_hash": "sha256:de5fa80d0bdbbe5f8d3c615b940b3095939d0b785e29690866f8c2d49a0cf051",
+      "inputSchema": {
+        "properties": {
+          "code": {
+            "type": "string"
+          },
+          "compile_only": {
+            "default": false,
+            "type": "boolean"
+          },
+          "data": {
+            "default": null,
+            "type": [
+              "object",
+              "null"
+            ]
+          },
+          "modules": {
+            "default": null,
+            "items": {
+              "type": "string"
+            },
+            "type": [
+              "array",
+              "null"
+            ]
+          },
+          "result_contract": {
+            "default": "legacy",
+            "enum": [
+              "legacy",
+              "task_v1"
+            ],
+            "type": "string"
+          },
+          "usage_context": {
+            "default": "unknown",
+            "enum": [
+              "project",
+              "test",
+              "unknown"
+            ],
+            "type": "string"
+          }
+        },
+        "required": [
+          "code"
+        ],
+        "type": "object"
+      },
+      "annotations": null
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+[package]
+name = "reaper-mcp-rs"
+version = "1.0.0"
+edition = "2024"
+description = "Ultra-fast native Rust MCP gateway for REAPER IPC bridge with lazy Python audio DSP dispatch"
+
+[dependencies]
+anyhow = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+strip = true

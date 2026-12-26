@@ -1,0 +1,54 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0/win-x64",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {},
+    ".NETCoreApp,Version=v10.0/win-x64": {
+      "CsiMcp/1.0.0": {
+        "dependencies": {
+          "ETABSv1": "1.0.0.0",
+          "SAFEv1": "1.0.0.0"
+        },
+        "runtime": {
+          "CsiMcp.dll": {}
+        }
+      },
+      "ETABSv1/1.0.0.0": {
+        "runtime": {
+          "ETABSv1.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "2.12.0.0"
+          }
+        }
+      },
+      "SAFEv1/1.0.0.0": {
+        "runtime": {
+          "SAFEv1.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "2.12.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CsiMcp/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ETABSv1/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "SAFEv1/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

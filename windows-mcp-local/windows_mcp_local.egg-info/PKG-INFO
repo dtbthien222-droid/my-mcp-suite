@@ -1,0 +1,39 @@
+Metadata-Version: 2.4
+Name: windows-mcp-local
+Version: 0.9.1
+Summary: Lightweight MCP Server for interacting with Windows Operating System.
+Author-email: Jeomon George <jeogeoalukka@gmail.com>
+Project-URL: Homepage, https://github.com/CursorTouch
+Project-URL: Repository, https://github.com/CursorTouch/Windows-MCP
+Project-URL: Issues, https://github.com/CursorTouch/Windows-MCP/issues
+Keywords: windows,mcp,ai,desktop,ai agent
+Classifier: Development Status :: 4 - Beta
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Operating System :: Microsoft :: Windows :: Windows 10
+Classifier: Operating System :: Microsoft :: Windows :: Windows 11
+Classifier: Programming Language :: Python :: 3.14
+Classifier: Topic :: Desktop Environment
+Classifier: Topic :: System :: Shells
+Requires-Python: >=3.14
+Description-Content-Type: text/markdown
+Requires-Dist: click>=8.2.1
+Requires-Dist: comtypes>=1.4.15
+Requires-Dist: dxcam>=0.3.0
+Requires-Dist: fastmcp>=3.0
+Requires-Dist: fuzzywuzzy>=0.18.0
+Requires-Dist: markdownify>=1.1.0
+Requires-Dist: pillow>=11.2.1
+Requires-Dist: platformdirs>=4.3.8
+Requires-Dist: posthog>=7.4.0
+Requires-Dist: psutil>=7.0.0
+Requires-Dist: pygments>=2.20.0
+Requires-Dist: python-levenshtein>=0.27.1
+Requires-Dist: pywin32>=311
+Requires-Dist: requests>=2.33.0
+Requires-Dist: tabulate>=0.9.0
+Requires-Dist: thefuzz>=0.22.1
+Requires-Dist: uuid7>=0.1.0
+Provides-Extra: dev
+Requires-Dist: ruff>=0.9.0; extra == "dev"
+Requires-Dist: pytest>=8.0.0; extra == "dev"
+Requires-Dist: pytest-asyncio>=0.24.0; extra == "dev"

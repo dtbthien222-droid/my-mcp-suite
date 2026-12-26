@@ -1,0 +1,26 @@
+[package]
+name = "rea_rust_accel"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+aho-corasick = "1.1"
+memchr = "2"
+napi = { version = "3", default-features = false, features = ["napi8", "serde-json"] }
+napi-derive = "3"
+oxc_allocator = "0.159"
+oxc_ast = { version = "0.159", features = ["serialize"] }
+oxc_parser = "0.159"
+oxc_span = "0.159"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = true

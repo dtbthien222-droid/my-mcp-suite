@@ -1,0 +1,979 @@
+File C:\Tools\csi-mcp\test_safe_v2.$sf was saved on 13-Dec-26 at 12:15:34 AM
+ 
+TABLE:  "ANALYSIS MODELING OPTIONS"
+   "Two Dimensional Only"=No   "Rigid Diaphragm At Top"=No   "Ignore Vertical Offsets"=Yes
+ 
+TABLE:  "ANALYSIS OPTIONS - AUTOMATIC MESH SETTINGS FOR FLOORS"
+   "Mesh Option"=General   "Maximum Mesh Size"=1000
+ 
+TABLE:  "ANALYSIS OPTIONS - AUTOMATIC RECTANGULAR MESH OPTIONS FOR WALLS"
+   "Maximum Mesh Size"=1250
+ 
+TABLE:  "ANALYSIS OPTIONS - CRACKING ANALYSIS OPTIONS"
+   "Reinforcement Source"="User and Designed"   "Minimum Tension Ratio"=0.0018   "Minimum Compression Ratio"=0
+ 
+TABLE:  "ANALYSIS OPTIONS - DESIGN AND RESPONSE RECOVERY OPTIONS"
+   "Number Design Threads"=0   "Number Recovery Threads"=0   "Use Memory Mapped Files"="Program Determined"   "Allow Model Differences"=No
+ 
+TABLE:  "ANALYSIS OPTIONS - SAPFIRE OPTIONS"
+   "Solver Option"=Advanced   "Analysis Process"=Auto   "Number Analysis Threads"=0   "Max File Size"=0
+ 
+TABLE:  "AREA ASSIGNMENTS - AUTO EDGE CONSTRAINTS"
+   UniqueName=SLAB1   Constraint=Yes
+ 
+TABLE:  "AREA ASSIGNMENTS - FLOOR AUTO MESH OPTIONS"
+   UniqueName=SLAB1   "Mesh Option"=Default   "Add Restraints"=No
+ 
+TABLE:  "AREA ASSIGNMENTS - INSERTION POINT"
+   UniqueName=SLAB1   "Cardinal Point"=Middle
+   UniqueName=OPEN1   "Cardinal Point"=Middle
+ 
+TABLE:  "AREA ASSIGNMENTS - SECTION PROPERTIES"
+   UniqueName=SLAB1   "Section Property"=S200   "Property Type"=Slab
+   UniqueName=OPEN1   "Section Property"=None   "Property Type"=Opening
+ 
+TABLE:  "AREA LOAD ASSIGNMENTS - UNIFORM"
+   UniqueName=SLAB1   "Load Pattern"=Live   Direction=Gravity   Load=0.0030000000000000005   GUID=4d8fe4d1-29b0-46f1-be47-17e8060d3d22
+   UniqueName=SLAB1   "Load Pattern"=SDL   Direction=Gravity   Load=0.002   GUID=b37adb1c-0333-4566-b8cf-c5ec768484fd
+ 
+TABLE:  "COLUMN OBJECT CONNECTIVITY"
+   "Unique Name"=1   UniquePtI=13   UniquePtJ=5   GUID=65481c50-ba84-474b-b1a8-7b6f44c59d49
+   "Unique Name"=2   UniquePtI=14   UniquePtJ=15   GUID=f45da713-a90b-426a-becd-bb1297ba0bfe
+   "Unique Name"=3   UniquePtI=16   UniquePtJ=8   GUID=8fb9c280-f334-41fe-9bff-dbb573c1d402
+   "Unique Name"=4   UniquePtI=17   UniquePtJ=18   GUID=7a93085e-8a19-46b2-ba1b-99918eeb95a5
+   "Unique Name"=5   UniquePtI=19   UniquePtJ=20   GUID=9c6ab182-f3cc-4626-8716-659b712e73f4
+   "Unique Name"=6   UniquePtI=21   UniquePtJ=22   GUID=ad9d71f1-b4ab-4318-91a1-8b123828652b
+   "Unique Name"=7   UniquePtI=23   UniquePtJ=6   GUID=e7a2d4da-7133-4a31-8a87-f8a6623e4c6d
+   "Unique Name"=8   UniquePtI=24   UniquePtJ=25   GUID=fa83d257-3ea2-4e27-a590-787bbb302bb8
+   "Unique Name"=9   UniquePtI=26   UniquePtJ=7   GUID=bb790aeb-5354-49d4-ae02-b9468541c5ef
+ 
+TABLE:  "COMPOSITE BEAM DESIGN PREFERENCES - AISC 360-16"
+   Shored?=No   "Middle Range"=70   "D/C Ratio Limit"=1   "Consider Axial Force?"=No   "Minimum PCC"=25   "Maximum PCC"=100   "Single Segment?"=No   "Min. Long. Spacing"=114.3   "Max. Long. Spacing"=914.4 _
+        "Min. Trans. Spacing"=76.19999999999999   "Max. Studs Per Row"=3   "Position of Studs"="Middle of the Ribs"   Camber?=Yes   "Camber DL"=80   "Min. Beam Depth"=342.9   "Min. Web Thick."=6.35   "Min. Beam Span"=7315.200000000001 _
+        "Min. Camber, abs"=19.049999999999997   "Minimum Camber, L/"=900   "Camber Abs. Max Limit"=152.39999999999998   "Camber Max Ratio"=180   "Camber Interval"=6.35   "Round Camber Down?"=Yes   "Pre-Comp DL Ratio"=0   "SDL+LL Ratio"=240 _
+        "LL Ratio"=360   "Net Ratio"=240   "Ieff reduction Factor"=1   "Vibration Criterion"=Walking   "Occupancy Category"="Paper Office"   "Driving Force"=65   "Walking Acceleration Limit, a0/g"=0.005   "Damping Ratio - Walking"=0.025 _
+        "Optimize Price?"=Yes   "Steel Price ($)"=1   "Stud Price ($)"=2   "Camber Price ($)"=0.1   phi-b=0.9   phi-bcpp=0.9   phi-v=0.9   "Reaction Factor"=1
+ 
+TABLE:  "CONCRETE DESIGN PREFERENCES - SP 63-13330-2012"
+   RelativeHumidity=60   MoistureContent=0.1   Gamma_b=1.3   Gamma_bt=1.5   Gamma_b1ST=1   Gamma_bLT=0.9   Gamma_b2=1   Gamma_b3Bm=1   Gamma_b3Col=0.85   Gamma_b4=1   Gamma_b5=1   Gamma_S=1.15   Gamma_S1=1   "Live Load Duration Factor"=1 _
+        "Snow Load Duration Factor"=1   "Ignore Pu?"=Yes   "Pattern Live Load Factor"=0.75   CoverTop=15   CoverBot=15   BarSize=18   InnerLayer="Layer B"   PTCGSTop=25   PTCGSBotExt=40   PTCGSBotInt=25   SlabType="Two Way" _
+        "Cover Beam Top"=40   "Cover Beam Bottom"=40   "Bar Size Beam Flexure"=28   "Bar Size Beam Shear"=12   "PTCGS Beam Top"=50   "PTCGS Beam Bottom"=50   UserStress=No   InitConcRat=0.8   LLFraction=0.5
+ 
+TABLE:  "CONCRETE SLAB DESIGN LOAD COMBINATION DATA"
+   "Combo Type"=Strength   "Combo Name"=DConS1
+   "Combo Type"=Strength   "Combo Name"=DConS2
+   "Combo Type"="Service Initial"   "Combo Name"=DConI1
+   "Combo Type"="Service Normal"   "Combo Name"=DConN1
+   "Combo Type"="Service Normal"   "Combo Name"=DConN2
+   "Combo Type"="Service Sustained"   "Combo Name"=DConL1
+   "Combo Type"="Service Sustained"   "Combo Name"=DConL2
+ 
+TABLE:  "CONCRETE SLAB DESIGN OVERWRITES - FINITE ELEMENT BASED"
+   "Unique Name"=SLAB1   "Rebar Material"=A615Gr60   "Cover Specification Type"="From Preferences"   LLRF=1   Design?=Yes   "Ignote PT?"=No
+ 
+TABLE:  "CONCRETE SLAB DESIGN OVERWRITES - PUNCHING SHEAR - GENERAL"
+   "Unique Name"=5   "Check Punching Shear?"="Program Determined"   "Location Type"=Auto   "Perimeter Type"=Auto   "Effective Depth Type"=Auto   "Opening Definition"=Auto   "Reinforcement Type"=None
+   "Unique Name"=6   "Check Punching Shear?"="Program Determined"   "Location Type"=Auto   "Perimeter Type"=Auto   "Effective Depth Type"=Auto   "Opening Definition"=Auto   "Reinforcement Type"=None
+   "Unique Name"=7   "Check Punching Shear?"="Program Determined"   "Location Type"=Auto   "Perimeter Type"=Auto   "Effective Depth Type"=Auto   "Opening Definition"=Auto   "Reinforcement Type"=None
+   "Unique Name"=8   "Check Punching Shear?"="Program Determined"   "Location Type"=Auto   "Perimeter Type"=Auto   "Effective Depth Type"=Auto   "Opening Definition"=Auto   "Reinforcement Type"=None
+   "Unique Name"=13   "Check Punching Shear?"="Program Determined"   "Location Type"=Auto   "Perimeter Type"=Auto   "Effective Depth Type"=Auto   "Opening Definition"=Auto   "Reinforcement Type"=None
+   "Unique Name"=14   "Check Punching Shear?"="Program Determined"   "Location Type"=Auto   "Perimeter Type"=Auto   "Effective Depth Type"=Auto   "Opening Definition"=Auto   "Reinforcement Type"=None
+   "Unique Name"=15   "Check Punching Shear?"="Program Determined"   "Location Type"=Auto   "Perimeter Type"=Auto   "Effective Depth Type"=Auto   "Opening Definition"=Auto   "Reinforcement Type"=None
+   "Unique Name"=16   "Check Punching Shear?"="Program Determined"   "Location Type"=Auto   "Perimeter Type"=Auto   "Effective Depth Type"=Auto   "Opening Definition"=Auto   "Reinforcement Type"=None
+   "Unique Name"=17   "Check Punching Shear?"="Program Determined"   "Location Type"=Auto   "Perimeter Type"=Auto   "Effective Depth Type"=Auto   "Opening Definition"=Auto   "Reinforcement Type"=None
+   "Unique Name"=18   "Check Punching Shear?"="Program Determined"   "Location Type"=Auto   "Perimeter Type"=Auto   "Effective Depth Type"=Auto   "Opening Definition"=Auto   "Reinforcement Type"=None
+   "Unique Name"=19   "Check Punching Shear?"="Program Determined"   "Location Type"=Auto   "Perimeter Type"=Auto   "Effective Depth Type"=Auto   "Opening Definition"=Auto   "Reinforcement Type"=None
+   "Unique Name"=20   "Check Punching Shear?"="Program Determined"   "Location Type"=Auto   "Perimeter Type"=Auto   "Effective Depth Type"=Auto   "Opening Definition"=Auto   "Reinforcement Type"=None
+   "Unique Name"=21   "Check Punching Shear?"="Program Determined"   "Location Type"=Auto   "Perimeter Type"=Auto   "Effective Depth Type"=Auto   "Opening Definition"=Auto   "Reinforcement Type"=None
+   "Unique Name"=22   "Check Punching Shear?"="Program Determined"   "Location Type"=Auto   "Perimeter Type"=Auto   "Effective Depth Type"=Auto   "Opening Definition"=Auto   "Reinforcement Type"=None
+   "Unique Name"=23   "Check Punching Shear?"="Program Determined"   "Location Type"=Auto   "Perimeter Type"=Auto   "Effective Depth Type"=Auto   "Opening Definition"=Auto   "Reinforcement Type"=None
+   "Unique Name"=24   "Check Punching Shear?"="Program Determined"   "Location Type"=Auto   "Perimeter Type"=Auto   "Effective Depth Type"=Auto   "Opening Definition"=Auto   "Reinforcement Type"=None
+   "Unique Name"=25   "Check Punching Shear?"="Program Determined"   "Location Type"=Auto   "Perimeter Type"=Auto   "Effective Depth Type"=Auto   "Opening Definition"=Auto   "Reinforcement Type"=None
+   "Unique Name"=26   "Check Punching Shear?"="Program Determined"   "Location Type"=Auto   "Perimeter Type"=Auto   "Effective Depth Type"=Auto   "Opening Definition"=Auto   "Reinforcement Type"=None
+ 
+TABLE:  "CONCRETE SLAB DESIGN OVERWRITES - STRIP BASED"
+   "Strip Name"=CSA1   "Strip Layer"=A   "Strip Design Type"="Column Strip"   Design?=Yes   "Ignote PT?"=No   "Rebar Material"=A615Gr60   "Cover Specification Type"="From Preferences"   LLRF=1
+   "Strip Name"=CSB1   "Strip Layer"=B   "Strip Design Type"="Column Strip"   Design?=Yes   "Ignote PT?"=No   "Rebar Material"=A615Gr60   "Cover Specification Type"="From Preferences"   LLRF=1
+ 
+TABLE:  "DECK PROPERTY DEFINITIONS"
+   Name=Deck1   "Deck Type"=Filled   "Slab Material"=4000Psi   "Deck Material"=A992Fy50   "Slab Depth"=87.5   "Rib Depth"=75   "Rib Width Top"=175   "Rib Width Bottom"=125   "Rib Spacing"=300   "Deck Shear Thickness"=1 _
+        "Deck Unit Weight"=0.00011012460517976592   "Shear Stud Diameter"=19   "Shear Stud Height"=150   "Shear Stud Tensile Strength"=400   "f11 Modifier"=1   "f22 Modifier"=1   "f12 Modifier"=1   "m11 Modifier"=1   "m22 Modifier"=1 _
+        "m12 Modifier"=1   "v13 Modifier"=1   "v23 Modifier"=1   "Mass Modifier"=1   "Weight Modifier"=1   Color=Magenta   GUID=298312c2-c2f4-4edf-8f45-99640f84e3c9
+ 
+TABLE:  "DIMENSION LINE OBJECT GEOMETRY"
+   "Grid System"=G1   "Drawn X1"=0   "Drawn Y1"=0   "Drawn X2"=0   "Drawn Y2"=6200   "Display X1"=-1000   "Display Y1"=0   "Display X2"=-1000   "Display Y2"=6200   GUID=e69481f4-a2e9-47a7-98e0-f8fcb0a14ac4
+   "Grid System"=G1   "Drawn X1"=0   "Drawn Y1"=6200   "Drawn X2"=0   "Drawn Y2"=12400   "Display X1"=-1000   "Display Y1"=6200   "Display X2"=-1000   "Display Y2"=12400   GUID=4dc2eff4-cfa2-4b0d-b90b-dcbd1da52b00
+   "Grid System"=G1   "Drawn X1"=0   "Drawn Y1"=12400   "Drawn X2"=6599.999999999999   "Drawn Y2"=12400   "Display X1"=0   "Display Y1"=13400   "Display X2"=6599.999999999999   "Display Y2"=13400   GUID=0a09fd6b-4036-40e3-8c58-7be5570044ff
+   "Grid System"=G1   "Drawn X1"=6599.999999999999   "Drawn Y1"=12400   "Drawn X2"=13199.999999999998   "Drawn Y2"=12400   "Display X1"=6599.999999999999   "Display Y1"=13400   "Display X2"=13199.999999999998   "Display Y2"=13400   GUID=92229805-ca2c-41e6-b262-343c9b1d20a1
+ 
+TABLE:  "FLOOR OBJECT CONNECTIVITY"
+   "Unique Name"=SLAB1   UniquePt1=5   UniquePt2=6   UniquePt3=7   UniquePt4=8   GUID=138f009e-41ba-4758-b624-253ff21529b8
+ 
+TABLE:  "FRAME ASSIGNMENTS - END LENGTH OFFSETS"
+   UniqueName=1   "Offset Option"=Auto   "Offset I"=0   "Offset J"=0   "Rigid Factor"=0   "Self Weight Option"=Auto
+   UniqueName=2   "Offset Option"=Auto   "Offset I"=0   "Offset J"=0   "Rigid Factor"=0   "Self Weight Option"=Auto
+   UniqueName=3   "Offset Option"=Auto   "Offset I"=0   "Offset J"=0   "Rigid Factor"=0   "Self Weight Option"=Auto
+   UniqueName=4   "Offset Option"=Auto   "Offset I"=0   "Offset J"=0   "Rigid Factor"=0   "Self Weight Option"=Auto
+   UniqueName=5   "Offset Option"=Auto   "Offset I"=0   "Offset J"=0   "Rigid Factor"=0   "Self Weight Option"=Auto
+   UniqueName=6   "Offset Option"=Auto   "Offset I"=0   "Offset J"=0   "Rigid Factor"=0   "Self Weight Option"=Auto
+   UniqueName=7   "Offset Option"=Auto   "Offset I"=0   "Offset J"=0   "Rigid Factor"=0   "Self Weight Option"=Auto
+   UniqueName=8   "Offset Option"=Auto   "Offset I"=0   "Offset J"=0   "Rigid Factor"=0   "Self Weight Option"=Auto
+   UniqueName=9   "Offset Option"=Auto   "Offset I"=0   "Offset J"=0   "Rigid Factor"=0   "Self Weight Option"=Auto
+ 
+TABLE:  "FRAME ASSIGNMENTS - FRAME AUTO MESH OPTIONS"
+   UniqueName=1   "Auto Mesh"=Yes   "At Intermediate Joints"=Yes   "At Intersections"=Yes   "Min Number?"=No   "Max Length?"=No
+   UniqueName=2   "Auto Mesh"=Yes   "At Intermediate Joints"=Yes   "At Intersections"=Yes   "Min Number?"=No   "Max Length?"=No
+   UniqueName=3   "Auto Mesh"=Yes   "At Intermediate Joints"=Yes   "At Intersections"=Yes   "Min Number?"=No   "Max Length?"=No
+   UniqueName=4   "Auto Mesh"=Yes   "At Intermediate Joints"=Yes   "At Intersections"=Yes   "Min Number?"=No   "Max Length?"=No
+   UniqueName=5   "Auto Mesh"=Yes   "At Intermediate Joints"=Yes   "At Intersections"=Yes   "Min Number?"=No   "Max Length?"=No
+   UniqueName=6   "Auto Mesh"=Yes   "At Intermediate Joints"=Yes   "At Intersections"=Yes   "Min Number?"=No   "Max Length?"=No
+   UniqueName=7   "Auto Mesh"=Yes   "At Intermediate Joints"=Yes   "At Intersections"=Yes   "Min Number?"=No   "Max Length?"=No
+   UniqueName=8   "Auto Mesh"=Yes   "At Intermediate Joints"=Yes   "At Intersections"=Yes   "Min Number?"=No   "Max Length?"=No
+   UniqueName=9   "Auto Mesh"=Yes   "At Intermediate Joints"=Yes   "At Intersections"=Yes   "Min Number?"=No   "Max Length?"=No
+ 
+TABLE:  "FRAME ASSIGNMENTS - INSERTION POINT"
+   UniqueName=1   "Cardinal Point"="10 (Centroid)"   Mirror2=No   Mirror3=No   "No Transform Stiffness"=Yes
+   UniqueName=2   "Cardinal Point"="10 (Centroid)"   Mirror2=No   Mirror3=No   "No Transform Stiffness"=Yes
+   UniqueName=3   "Cardinal Point"="10 (Centroid)"   Mirror2=No   Mirror3=No   "No Transform Stiffness"=Yes
+   UniqueName=4   "Cardinal Point"="10 (Centroid)"   Mirror2=No   Mirror3=No   "No Transform Stiffness"=Yes
+   UniqueName=5   "Cardinal Point"="10 (Centroid)"   Mirror2=No   Mirror3=No   "No Transform Stiffness"=Yes
+   UniqueName=6   "Cardinal Point"="10 (Centroid)"   Mirror2=No   Mirror3=No   "No Transform Stiffness"=Yes
+   UniqueName=7   "Cardinal Point"="10 (Centroid)"   Mirror2=No   Mirror3=No   "No Transform Stiffness"=Yes
+   UniqueName=8   "Cardinal Point"="10 (Centroid)"   Mirror2=No   Mirror3=No   "No Transform Stiffness"=Yes
+   UniqueName=9   "Cardinal Point"="10 (Centroid)"   Mirror2=No   Mirror3=No   "No Transform Stiffness"=Yes
+ 
+TABLE:  "FRAME ASSIGNMENTS - OUTPUT STATIONS"
+   UniqueName=1   "Station Option"="Min Stations"   "Min Stations"=3
+   UniqueName=2   "Station Option"="Min Stations"   "Min Stations"=3
+   UniqueName=3   "Station Option"="Min Stations"   "Min Stations"=3
+   UniqueName=4   "Station Option"="Min Stations"   "Min Stations"=3
+   UniqueName=5   "Station Option"="Min Stations"   "Min Stations"=3
+   UniqueName=6   "Station Option"="Min Stations"   "Min Stations"=3
+   UniqueName=7   "Station Option"="Min Stations"   "Min Stations"=3
+   UniqueName=8   "Station Option"="Min Stations"   "Min Stations"=3
+   UniqueName=9   "Station Option"="Min Stations"   "Min Stations"=3
+ 
+TABLE:  "FRAME ASSIGNMENTS - SECTION PROPERTIES"
+   UniqueName=1   "Auto Select List"=N.A.   "Section Property"=C500x500
+   UniqueName=2   "Auto Select List"=N.A.   "Section Property"=C500x500
+   UniqueName=3   "Auto Select List"=N.A.   "Section Property"=C500x500
+   UniqueName=4   "Auto Select List"=N.A.   "Section Property"=C500x500
+   UniqueName=5   "Auto Select List"=N.A.   "Section Property"=C500x500
+   UniqueName=6   "Auto Select List"=N.A.   "Section Property"=C500x500
+   UniqueName=7   "Auto Select List"=N.A.   "Section Property"=C500x500
+   UniqueName=8   "Auto Select List"=N.A.   "Section Property"=C500x500
+   UniqueName=9   "Auto Select List"=N.A.   "Section Property"=C500x500
+ 
+TABLE:  "FRAME SECTION PROPERTY DEFINITIONS - AUTO SELECT LIST"
+   Name=A-CompBm   DesignType=Steel   "From File?"=Yes   "File Name"=AISC14   "Starting Section"=Median   "Included Section"=W27X84   GUID=0aee81f5-5e58-4cd5-af5f-de4496b01835
+   Name=A-CompBm   "Included Section"=W24X76
+   Name=A-CompBm   "Included Section"=W24X68
+   Name=A-CompBm   "Included Section"=W24X62
+   Name=A-CompBm   "Included Section"=W24X55
+   Name=A-CompBm   "Included Section"=W21X62
+   Name=A-CompBm   "Included Section"=W21X57
+   Name=A-CompBm   "Included Section"=W21X55
+   Name=A-CompBm   "Included Section"=W21X50
+   Name=A-CompBm   "Included Section"=W21X44
+   Name=A-CompBm   "Included Section"=W18X50
+   Name=A-CompBm   "Included Section"=W18X40
+   Name=A-CompBm   "Included Section"=W18X35
+   Name=A-CompBm   "Included Section"=W16X31
+   Name=A-CompBm   "Included Section"=W16X26
+   Name=A-CompBm   "Included Section"=W14X30
+   Name=A-CompBm   "Included Section"=W14X26
+   Name=A-CompBm   "Included Section"=W14X22
+   Name=A-CompBm   "Included Section"=W12X26
+   Name=A-CompBm   "Included Section"=W12X22
+   Name=A-CompBm   "Included Section"=W12X19
+   Name=A-CompBm   "Included Section"=W12X16
+   Name=A-CompBm   "Included Section"=W12X14
+   Name=A-CompBm   "Included Section"=W10X19
+   Name=A-CompBm   "Included Section"=W10X17
+   Name=A-CompBm   "Included Section"=W10X15
+   Name=A-CompBm   "Included Section"=W10X12
+   Name=A-CompBm   "Included Section"=W36X135
+   Name=A-CompBm   "Included Section"=W33X118
+   Name=A-CompBm   "Included Section"=W30X108
+   Name=A-CompBm   "Included Section"=W30X99
+   Name=A-CompBm   "Included Section"=W30X90
+   Name=A-CompBm   "Included Section"=W27X102
+   Name=A-CompBm   "Included Section"=W27X94
+   Name=A-CompBm   "Included Section"=W18X46
+   Name=A-GravBm   DesignType=Steel   "From File?"=Yes   "File Name"=AISC14   "Starting Section"=Median   "Included Section"=W33X118   GUID=912aeca2-1e78-4e14-a12a-e46ed968c140
+   Name=A-GravBm   "Included Section"=W30X116
+   Name=A-GravBm   "Included Section"=W30X108
+   Name=A-GravBm   "Included Section"=W30X99
+   Name=A-GravBm   "Included Section"=W30X90
+   Name=A-GravBm   "Included Section"=W27X94
+   Name=A-GravBm   "Included Section"=W27X84
+   Name=A-GravBm   "Included Section"=W24X76
+   Name=A-GravBm   "Included Section"=W24X68
+   Name=A-GravBm   "Included Section"=W24X62
+   Name=A-GravBm   "Included Section"=W24X55
+   Name=A-GravBm   "Included Section"=W21X57
+   Name=A-GravBm   "Included Section"=W21X50
+   Name=A-GravBm   "Included Section"=W21X44
+   Name=A-GravBm   "Included Section"=W18X46
+   Name=A-GravBm   "Included Section"=W18X40
+   Name=A-GravBm   "Included Section"=W18X35
+   Name=A-GravBm   "Included Section"=W16X36
+   Name=A-GravBm   "Included Section"=W16X31
+   Name=A-GravBm   "Included Section"=W16X26
+   Name=A-GravBm   "Included Section"=W14X38
+   Name=A-GravBm   "Included Section"=W14X34
+   Name=A-GravBm   "Included Section"=W14X30
+   Name=A-GravBm   "Included Section"=W12X30
+   Name=A-GravBm   "Included Section"=W12X26
+   Name=A-GravCol   DesignType=Steel   "From File?"=Yes   "File Name"=AISC14   "Starting Section"=Median   "Included Section"=W14X211   GUID=ce27c0f0-7cb6-4828-9034-5c60a3d6d7bd
+   Name=A-GravCol   "Included Section"=W14X193
+   Name=A-GravCol   "Included Section"=W14X176
+   Name=A-GravCol   "Included Section"=W14X159
+   Name=A-GravCol   "Included Section"=W14X145
+   Name=A-GravCol   "Included Section"=W14X132
+   Name=A-GravCol   "Included Section"=W14X120
+   Name=A-GravCol   "Included Section"=W14X109
+   Name=A-GravCol   "Included Section"=W14X82
+   Name=A-GravCol   "Included Section"=W14X74
+   Name=A-GravCol   "Included Section"=W14X68
+   Name=A-GravCol   "Included Section"=W14X61
+   Name=A-GravCol   "Included Section"=W12X120
+   Name=A-GravCol   "Included Section"=W12X106
+   Name=A-GravCol   "Included Section"=W12X96
+   Name=A-GravCol   "Included Section"=W12X87
+   Name=A-GravCol   "Included Section"=W12X79
+   Name=A-GravCol   "Included Section"=W12X72
+   Name=A-GravCol   "Included Section"=W12X58
+   Name=A-GravCol   "Included Section"=W12X53
+   Name=A-GravCol   "Included Section"=W10X60
+   Name=A-GravCol   "Included Section"=W10X45
+   Name=A-GravCol   "Included Section"=W10X39
+   Name=A-GravCol   "Included Section"=W10X33
+   Name=A-LatBm   DesignType=Steel   "From File?"=Yes   "File Name"=AISC14   "Starting Section"=Median   "Included Section"=W36X182   GUID=bc8fa6b7-143f-4d50-a8f9-f8972aee8672
+   Name=A-LatBm   "Included Section"=W36X170
+   Name=A-LatBm   "Included Section"=W36X160
+   Name=A-LatBm   "Included Section"=W36X150
+   Name=A-LatBm   "Included Section"=W33X152
+   Name=A-LatBm   "Included Section"=W33X141
+   Name=A-LatBm   "Included Section"=W33X130
+   Name=A-LatBm   "Included Section"=W30X132
+   Name=A-LatBm   "Included Section"=W30X124
+   Name=A-LatBm   "Included Section"=W30X116
+   Name=A-LatBm   "Included Section"=W30X108
+   Name=A-LatBm   "Included Section"=W27X129
+   Name=A-LatBm   "Included Section"=W27X114
+   Name=A-LatBm   "Included Section"=W27X102
+   Name=A-LatBm   "Included Section"=W27X94
+   Name=A-LatBm   "Included Section"=W24X94
+   Name=A-LatBm   "Included Section"=W24X84
+   Name=A-LatBm   "Included Section"=W24X76
+   Name=A-LatBm   "Included Section"=W24X62
+   Name=A-LatBm   "Included Section"=W21X68
+   Name=A-LatBm   "Included Section"=W21X62
+   Name=A-LatBm   "Included Section"=W21X57
+   Name=A-LatBm   "Included Section"=W21X55
+   Name=A-LatBm   "Included Section"=W18X60
+   Name=A-LatBm   "Included Section"=W18X55
+   Name=A-LatBm   "Included Section"=W18X50
+   Name=A-LatBm   "Included Section"=W36X135
+   Name=A-LatBm   "Included Section"=W33X118
+   Name=A-LatBm   "Included Section"=W30X99
+   Name=A-LatBm   "Included Section"=W30X90
+   Name=A-LatBm   "Included Section"=W24X55
+   Name=A-LatBm   "Included Section"=W21X50
+   Name=A-LatBm   "Included Section"=W18X46
+   Name=A-LatBm   "Included Section"=W18X40
+   Name=A-LatBm   "Included Section"=W18X35
+   Name=A-LatCol   DesignType=Steel   "From File?"=Yes   "File Name"=AISC14   "Starting Section"=Median   "Included Section"=W14X500   GUID=13342843-32de-4e62-b466-8bbebd08b9b8
+   Name=A-LatCol   "Included Section"=W14X455
+   Name=A-LatCol   "Included Section"=W14X426
+   Name=A-LatCol   "Included Section"=W14X398
+   Name=A-LatCol   "Included Section"=W14X370
+   Name=A-LatCol   "Included Section"=W14X342
+   Name=A-LatCol   "Included Section"=W14X311
+   Name=A-LatCol   "Included Section"=W14X283
+   Name=A-LatCol   "Included Section"=W14X257
+   Name=A-LatCol   "Included Section"=W14X233
+   Name=A-LatCol   "Included Section"=W14X211
+   Name=A-LatCol   "Included Section"=W14X193
+   Name=A-LatCol   "Included Section"=W14X176
+   Name=A-LatCol   "Included Section"=W14X159
+   Name=A-LatCol   "Included Section"=W14X145
+   Name=A-LatCol   "Included Section"=W14X132
+   Name=A-LatCol   "Included Section"=W12X210
+   Name=A-LatCol   "Included Section"=W12X190
+   Name=A-LatCol   "Included Section"=W12X170
+   Name=A-LatCol   "Included Section"=W12X152
+   Name=A-LatCol   "Included Section"=W12X136
+   Name=A-LatCol   "Included Section"=W12X120
+   Name=A-LatCol   "Included Section"=W12X106
+   Name=A-LatCol   "Included Section"=W12X96
+   Name=A-LatCol   "Included Section"=W14X120
+   Name=A-LatCol   "Included Section"=W14X109
+   Name=A-LatCol   "Included Section"=W14X99
+   Name=A-LatCol   "Included Section"=W14X90
+   Name=A-LatCol   "Included Section"=W14X68
+   Name=A-LatCol   "Included Section"=W14X61
+   Name=A-LatCol   "Included Section"=W14X53
+   Name=A-LatCol   "Included Section"=W14X48
+   Name=A-LatCol   "Included Section"=W14X43
+   Name=A-LatCol   "Included Section"=W12X87
+   Name=A-LatCol   "Included Section"=W12X79
+   Name=A-LatCol   "Included Section"=W12X72
+   Name=A-LatCol   "Included Section"=W12X65
+   Name=A-LatCol   "Included Section"=W12X58
+   Name=A-LatCol   "Included Section"=W12X53
+   Name=A-LatCol   "Included Section"=W12X50
+   Name=A-LatCol   "Included Section"=W12X45
+   Name=A-LatCol   "Included Section"=W12X40
+   Name=A-LatCol   "Included Section"=W10X112
+   Name=A-LatCol   "Included Section"=W10X100
+   Name=A-LatCol   "Included Section"=W10X88
+   Name=A-LatCol   "Included Section"=W10X77
+   Name=A-LatCol   "Included Section"=W10X68
+   Name=A-LatCol   "Included Section"=W10X60
+   Name=A-LatCol   "Included Section"=W10X54
+   Name=A-LatCol   "Included Section"=W10X49
+   Name=A-LatCol   "Included Section"=W10X45
+   Name=A-LatCol   "Included Section"=W10X39
+   Name=A-LatCol   "Included Section"=W10X33
+   Name=A-LatCol   "Included Section"=W8X67
+   Name=A-LatCol   "Included Section"=W8X58
+   Name=A-LatCol   "Included Section"=W8X48
+   Name=A-LatCol   "Included Section"=W8X40
+   Name=A-LatCol   "Included Section"=W8X35
+   Name=A-LatCol   "Included Section"=W8X31
+ 
+TABLE:  "FRAME SECTION PROPERTY DEFINITIONS - CONCRETE RECTANGULAR"
+   Name=C500x500   Material=B35   "From File?"=No   Depth=500   Width=500   "Rigid Zone?"=No   "Column Drop Panel?"=No   "Include Column Capital?"=No   "Notional Size Type"=Auto   "Notional Auto Factor"=1   "Section Type"=Column _
+        "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1   "Mass Modifier"=1   "Weight Modifier"=1   Color=Green   GUID=202bf1ad-a7d5-403c-8265-fcf553b79d30
+   Name=ConcBm   Material=4000Psi   "From File?"=No   Depth=500   Width=375   "Rigid Zone?"=No   "Column Drop Panel?"=No   "Include Column Capital?"=No   "Notional Size Type"=Auto   "Notional Auto Factor"=1   "Section Type"=Beam _
+        "Longitudinal Rebar Material"=A615Gr60   "Shear Rebar Material"=A615Gr60   "Flange Dimension Option"="Analysis Property"   "Cover Top"=60   "Cover Bottom"=60   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1 _
+        "I22 Modifier"=1   "I33 Modifier"=1   "Mass Modifier"=1   "Weight Modifier"=1   Color=Cyan   GUID=554d0294-9c6e-4017-a448-fa9959dd91b7
+   Name=ConcCol   Material=4000Psi   "From File?"=No   Depth=375   Width=375   "Rigid Zone?"=No   "Column Drop Panel?"=No   "Include Column Capital?"=No   "Notional Size Type"=Auto   "Notional Auto Factor"=1   "Section Type"=Column _
+        "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1   "Mass Modifier"=1   "Weight Modifier"=1   Color=Green   GUID=cd605bca-888c-4a31-9f4f-4ba1a8b73f7e
+ 
+TABLE:  "FRAME SECTION PROPERTY DEFINITIONS - STEEL I/WIDE FLANGE"
+   Name=SteelBm   Material=A992Fy50   "From File?"=No   "Total Depth"=500   "Top Flange Width"=166.66666666666666   "Top Flange Thickness"=12.5   "Web Thickness"=6.25   "Bottom Flange Width"=166.66666666666666 _
+        "Bottom Flange Thickness"=12.5   "Fillet Radius"=0   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1   "Mass Modifier"=1   "Weight Modifier"=1   Color=Blue   GUID=f2298fcb-e5ed-4139-9887-c55d15889061
+   Name=SteelCol   Material=A992Fy50   "From File?"=No   "Total Depth"=500   "Top Flange Width"=500   "Top Flange Thickness"=25   "Web Thickness"=12.5   "Bottom Flange Width"=500   "Bottom Flange Thickness"=25   "Fillet Radius"=0 _
+        "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1   "Mass Modifier"=1   "Weight Modifier"=1   Color=Gray8Dark   GUID=d9e64f8a-ec60-47d4-8e0d-fb7005645855
+   Name=W10X100   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W10X100   "Total Depth"=281.94   "Top Flange Width"=261.62   "Top Flange Thickness"=28.448000000000004   "Web Thickness"=17.272000000000002 _
+        "Bottom Flange Width"=261.62   "Bottom Flange Thickness"=28.448000000000004   "Fillet Radius"=12.7   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1   "Mass Modifier"=1 _
+        "Weight Modifier"=1   Color=Blue   GUID=9c66fbca-20f7-4bac-842f-f567ae2c12e7
+   Name=W10X112   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W10X112   "Total Depth"=289.56   "Top Flange Width"=264.16   "Top Flange Thickness"=31.75   "Web Thickness"=19.177 _
+        "Bottom Flange Width"=264.16   "Bottom Flange Thickness"=31.75   "Fillet Radius"=12.700000000000003   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1   "Mass Modifier"=1 _
+        "Weight Modifier"=1   Color=Gray8Dark   GUID=1e74162a-3786-4d89-9158-36f0c1a499ed
+   Name=W10X12   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W10X12   "Total Depth"=250.69799999999998   "Top Flange Width"=100.584   "Top Flange Thickness"=5.334   "Web Thickness"=4.8260000000000005 _
+        "Bottom Flange Width"=100.584   "Bottom Flange Thickness"=5.334   "Fillet Radius"=7.620000000000001   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1   "Mass Modifier"=1 _
+        "Weight Modifier"=1   Color=Red   GUID=ec2d5780-812d-4196-89ef-3e9670e59c6f
+   Name=W10X15   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W10X15   "Total Depth"=253.746   "Top Flange Width"=101.6   "Top Flange Thickness"=6.8580000000000005   "Web Thickness"=5.8420000000000005 _
+        "Bottom Flange Width"=101.6   "Bottom Flange Thickness"=6.8580000000000005   "Fillet Radius"=7.619999999999999   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Cyan   GUID=9a569953-69d6-48b4-8d10-d9ca597eae31
+   Name=W10X17   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W10X17   "Total Depth"=256.54   "Top Flange Width"=101.854   "Top Flange Thickness"=8.382   "Web Thickness"=6.096   "Bottom Flange Width"=101.854 _
+        "Bottom Flange Thickness"=8.382   "Fillet Radius"=7.619999999999999   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1   "Mass Modifier"=1   "Weight Modifier"=1 _
+        Color=Green   GUID=a7e9e6fb-f779-45ef-854a-c1272b021436
+   Name=W10X19   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W10X19   "Total Depth"=259.08   "Top Flange Width"=102.10799999999999   "Top Flange Thickness"=10.033000000000001   "Web Thickness"=6.35 _
+        "Bottom Flange Width"=102.10799999999999   "Bottom Flange Thickness"=10.033000000000001   "Fillet Radius"=7.619999999999997   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1 _
+        "I33 Modifier"=1   "Mass Modifier"=1   "Weight Modifier"=1   Color=Blue   GUID=7692ac27-2628-443a-8ca9-5d11a32ed161
+   Name=W10X33   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W10X33   "Total Depth"=247.14200000000002   "Top Flange Width"=202.184   "Top Flange Thickness"=11.049   "Web Thickness"=7.366 _
+        "Bottom Flange Width"=202.184   "Bottom Flange Thickness"=11.049   "Fillet Radius"=12.700000000000003   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Cyan   GUID=fb6767f7-d710-48f6-976f-c56f57336511
+   Name=W10X39   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W10X39   "Total Depth"=251.968   "Top Flange Width"=202.946   "Top Flange Thickness"=13.462000000000002   "Web Thickness"=8.001 _
+        "Bottom Flange Width"=202.946   "Bottom Flange Thickness"=13.462000000000002   "Fillet Radius"=12.700000000000001   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Green   GUID=43760751-1a61-4702-aa1b-3658279d845d
+   Name=W10X45   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W10X45   "Total Depth"=256.54   "Top Flange Width"=203.708   "Top Flange Thickness"=15.748   "Web Thickness"=8.889999999999999 _
+        "Bottom Flange Width"=203.708   "Bottom Flange Thickness"=15.748   "Fillet Radius"=12.700000000000005   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Blue   GUID=a0ee6ca7-f420-43e4-9b9e-df03fde2755c
+   Name=W10X49   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W10X49   "Total Depth"=254   "Top Flange Width"=254   "Top Flange Thickness"=14.224000000000002   "Web Thickness"=8.636000000000001 _
+        "Bottom Flange Width"=254   "Bottom Flange Thickness"=14.224000000000002   "Fillet Radius"=12.700000000000001   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Gray8Dark   GUID=7af5271b-22c7-4ea7-b244-443687ab1149
+   Name=W10X54   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W10X54   "Total Depth"=256.54   "Top Flange Width"=254   "Top Flange Thickness"=15.621   "Web Thickness"=9.398   "Bottom Flange Width"=254 _
+        "Bottom Flange Thickness"=15.621   "Fillet Radius"=12.827000000000004   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1   "Mass Modifier"=1   "Weight Modifier"=1 _
+        Color=Yellow   GUID=b293166a-712b-4b2c-98ed-300c7d310e50
+   Name=W10X60   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W10X60   "Total Depth"=259.08   "Top Flange Width"=256.54   "Top Flange Thickness"=17.272000000000002   "Web Thickness"=10.668 _
+        "Bottom Flange Width"=256.54   "Bottom Flange Thickness"=17.272000000000002   "Fillet Radius"=12.699999999999996   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Magenta   GUID=d2efe750-c4f9-497a-9b6d-4b5e87a8c697
+   Name=W10X68   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W10X68   "Total Depth"=264.16   "Top Flange Width"=256.54   "Top Flange Thickness"=19.558   "Web Thickness"=11.937999999999999 _
+        "Bottom Flange Width"=256.54   "Bottom Flange Thickness"=19.558   "Fillet Radius"=12.700000000000003   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Red   GUID=555fe345-2788-490d-9857-21926e287f26
+   Name=W10X77   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W10X77   "Total Depth"=269.24   "Top Flange Width"=259.08   "Top Flange Thickness"=22.098   "Web Thickness"=13.462000000000002 _
+        "Bottom Flange Width"=259.08   "Bottom Flange Thickness"=22.098   "Fillet Radius"=12.700000000000003   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Cyan   GUID=8382f989-00d6-4624-b65a-747e1b7170d0
+   Name=W10X88   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W10X88   "Total Depth"=274.32000000000005   "Top Flange Width"=261.62   "Top Flange Thickness"=25.146   "Web Thickness"=15.366999999999999 _
+        "Bottom Flange Width"=261.62   "Bottom Flange Thickness"=25.146   "Fillet Radius"=12.700000000000003   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Green   GUID=48fb2f21-ae37-4a37-8ecc-e949f3e0bce3
+   Name=W12X106   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W12X106   "Total Depth"=327.66   "Top Flange Width"=309.88   "Top Flange Thickness"=25.146   "Web Thickness"=15.494 _
+        "Bottom Flange Width"=309.88   "Bottom Flange Thickness"=25.146   "Fillet Radius"=15.240000000000002   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Blue   GUID=d9d193ef-c413-4dd0-a288-a6074336e6c0
+   Name=W12X120   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W12X120   "Total Depth"=332.74   "Top Flange Width"=312.42   "Top Flange Thickness"=28.194000000000003   "Web Thickness"=18.034 _
+        "Bottom Flange Width"=312.42   "Bottom Flange Thickness"=28.194000000000003   "Fillet Radius"=14.985999999999997   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Gray8Dark   GUID=4f6a7b83-9cbe-4fe8-89bf-756beb6946fa
+   Name=W12X136   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W12X136   "Total Depth"=340.36   "Top Flange Width"=314.96000000000004   "Top Flange Thickness"=31.75   "Web Thickness"=20.066000000000003 _
+        "Bottom Flange Width"=314.96000000000004   "Bottom Flange Thickness"=31.75   "Fillet Radius"=15.240000000000002   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Yellow   GUID=9f23b286-aec5-45b2-960a-0813aafd7bce
+   Name=W12X14   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W12X14   "Total Depth"=302.26   "Top Flange Width"=100.83800000000001   "Top Flange Thickness"=5.715   "Web Thickness"=5.08 _
+        "Bottom Flange Width"=100.83800000000001   "Bottom Flange Thickness"=5.715   "Fillet Radius"=7.620000000000001   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Gray8Dark   GUID=0cd3dd31-8a4d-4126-8bda-1bfcca5bf683
+   Name=W12X152   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W12X152   "Total Depth"=347.97999999999996   "Top Flange Width"=317.5   "Top Flange Thickness"=35.559999999999995   "Web Thickness"=22.098 _
+        "Bottom Flange Width"=317.5   "Bottom Flange Thickness"=35.559999999999995   "Fillet Radius"=15.240000000000002   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Magenta   GUID=23ed3dec-90eb-49bb-a373-60623622fc1c
+   Name=W12X16   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W12X16   "Total Depth"=304.8   "Top Flange Width"=101.346   "Top Flange Thickness"=6.731000000000001   "Web Thickness"=5.588 _
+        "Bottom Flange Width"=101.346   "Bottom Flange Thickness"=6.731000000000001   "Fillet Radius"=7.619999999999998   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Yellow   GUID=7e38781d-bc2e-4402-b98c-8eb669da71a7
+   Name=W12X170   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W12X170   "Total Depth"=355.6   "Top Flange Width"=320.04   "Top Flange Thickness"=39.624   "Web Thickness"=24.384 _
+        "Bottom Flange Width"=320.04   "Bottom Flange Thickness"=39.624   "Fillet Radius"=15.240000000000002   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Red   GUID=61bba7d4-072e-4657-a0e6-3829ab7a7043
+   Name=W12X19   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W12X19   "Total Depth"=309.88   "Top Flange Width"=101.854   "Top Flange Thickness"=8.889999999999999   "Web Thickness"=5.968999999999999 _
+        "Bottom Flange Width"=101.854   "Bottom Flange Thickness"=8.889999999999999   "Fillet Radius"=7.620000000000003   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Magenta   GUID=31a81e34-7201-47dd-bd0f-4a27e3ffb333
+   Name=W12X190   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W12X190   "Total Depth"=365.76   "Top Flange Width"=322.58   "Top Flange Thickness"=44.196   "Web Thickness"=26.924000000000003 _
+        "Bottom Flange Width"=322.58   "Bottom Flange Thickness"=44.196   "Fillet Radius"=14.986000000000004   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Cyan   GUID=07ad2e71-e2e2-46c5-8bc4-8f02a2e3a58c
+   Name=W12X210   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W12X210   "Total Depth"=373.38   "Top Flange Width"=325.12   "Top Flange Thickness"=48.26   "Web Thickness"=29.971999999999998 _
+        "Bottom Flange Width"=325.12   "Bottom Flange Thickness"=48.26   "Fillet Radius"=15.240000000000002   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1   "Mass Modifier"=1 _
+        "Weight Modifier"=1   Color=Green   GUID=799255b1-45c9-4b88-b462-f507a8f7560d
+   Name=W12X22   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W12X22   "Total Depth"=312.42   "Top Flange Width"=102.36200000000001   "Top Flange Thickness"=10.795   "Web Thickness"=6.604 _
+        "Bottom Flange Width"=102.36200000000001   "Bottom Flange Thickness"=10.795   "Fillet Radius"=7.619999999999999   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Red   GUID=62687069-784a-4aa8-8146-05e9796b48e1
+   Name=W12X26   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W12X26   "Total Depth"=309.88   "Top Flange Width"=164.846   "Top Flange Thickness"=9.652000000000001   "Web Thickness"=5.8420000000000005 _
+        "Bottom Flange Width"=164.846   "Bottom Flange Thickness"=9.652000000000001   "Fillet Radius"=7.620000000000001   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Blue   GUID=068f5736-6578-4c02-a8f7-f40c9f7a8516
+   Name=W12X30   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W12X30   "Total Depth"=312.42   "Top Flange Width"=165.608   "Top Flange Thickness"=11.176   "Web Thickness"=6.604 _
+        "Bottom Flange Width"=165.608   "Bottom Flange Thickness"=11.176   "Fillet Radius"=7.619999999999999   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Gray8Dark   GUID=8ed4f17a-e117-48a1-9cd6-766da8b7f23b
+   Name=W12X40   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W12X40   "Total Depth"=302.26   "Top Flange Width"=203.454   "Top Flange Thickness"=13.081000000000001   "Web Thickness"=7.492999999999999 _
+        "Bottom Flange Width"=203.454   "Bottom Flange Thickness"=13.081000000000001   "Fillet Radius"=12.827   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Yellow   GUID=e0c47772-bd33-49cd-8701-761febdcee44
+   Name=W12X45   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W12X45   "Total Depth"=307.34   "Top Flange Width"=204.47000000000003   "Top Flange Thickness"=14.604999999999999   "Web Thickness"=8.509 _
+        "Bottom Flange Width"=204.47000000000003   "Bottom Flange Thickness"=14.604999999999999   "Fillet Radius"=12.827000000000004   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1 _
+        "I33 Modifier"=1   "Mass Modifier"=1   "Weight Modifier"=1   Color=Magenta   GUID=1c79698f-e0da-49a6-aac9-8584a5088dd6
+   Name=W12X50   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W12X50   "Total Depth"=309.88   "Top Flange Width"=205.232   "Top Flange Thickness"=16.256   "Web Thickness"=9.398 _
+        "Bottom Flange Width"=205.232   "Bottom Flange Thickness"=16.256   "Fillet Radius"=12.7   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1   "Mass Modifier"=1 _
+        "Weight Modifier"=1   Color=Red   GUID=9d186dbe-8d07-46ce-ab0d-986ae85cd524
+   Name=W12X53   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W12X53   "Total Depth"=307.34   "Top Flange Width"=254   "Top Flange Thickness"=14.604999999999999   "Web Thickness"=8.763 _
+        "Bottom Flange Width"=254   "Bottom Flange Thickness"=14.604999999999999   "Fillet Radius"=15.366999999999999   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Cyan   GUID=a1224a7c-c056-4ca4-986a-766d09f8e28e
+   Name=W12X58   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W12X58   "Total Depth"=309.88   "Top Flange Width"=254   "Top Flange Thickness"=16.256   "Web Thickness"=9.144   "Bottom Flange Width"=254 _
+        "Bottom Flange Thickness"=16.256   "Fillet Radius"=15.239999999999998   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1   "Mass Modifier"=1   "Weight Modifier"=1 _
+        Color=Green   GUID=0365141f-2c44-4026-9de5-cd66373ac2f5
+   Name=W12X65   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W12X65   "Total Depth"=307.34   "Top Flange Width"=304.8   "Top Flange Thickness"=15.366999999999999   "Web Thickness"=9.906 _
+        "Bottom Flange Width"=304.8   "Bottom Flange Thickness"=15.366999999999999   "Fillet Radius"=15.113000000000001   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Blue   GUID=7f0216a2-5ccc-427f-b73a-f1afbb3c6685
+   Name=W12X72   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W12X72   "Total Depth"=312.42   "Top Flange Width"=304.8   "Top Flange Thickness"=17.018   "Web Thickness"=10.922   "Bottom Flange Width"=304.8 _
+        "Bottom Flange Thickness"=17.018   "Fillet Radius"=15.240000000000002   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1   "Mass Modifier"=1   "Weight Modifier"=1 _
+        Color=Gray8Dark   GUID=b372d91e-6b17-421f-b36a-3f0469d957c0
+   Name=W12X79   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W12X79   "Total Depth"=314.96000000000004   "Top Flange Width"=307.34   "Top Flange Thickness"=18.669   "Web Thickness"=11.937999999999999 _
+        "Bottom Flange Width"=307.34   "Bottom Flange Thickness"=18.669   "Fillet Radius"=15.113000000000003   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Yellow   GUID=67632de1-3c08-48ed-bfd6-fc3783f4f423
+   Name=W12X87   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W12X87   "Total Depth"=317.5   "Top Flange Width"=307.34   "Top Flange Thickness"=20.574   "Web Thickness"=13.081000000000001 _
+        "Bottom Flange Width"=307.34   "Bottom Flange Thickness"=20.574   "Fillet Radius"=15.239999999999998   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Magenta   GUID=7b7eabd8-02f8-46bb-b1f5-d7c981ba2d67
+   Name=W12X96   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W12X96   "Total Depth"=322.58   "Top Flange Width"=309.88   "Top Flange Thickness"=22.86   "Web Thickness"=13.97   "Bottom Flange Width"=309.88 _
+        "Bottom Flange Thickness"=22.86   "Fillet Radius"=15.240000000000002   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1   "Mass Modifier"=1   "Weight Modifier"=1 _
+        Color=Green   GUID=a751492a-224f-494b-9a1a-0fa2efca3b10
+   Name=W14X109   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W14X109   "Total Depth"=363.22   "Top Flange Width"=370.84   "Top Flange Thickness"=21.844   "Web Thickness"=13.335 _
+        "Bottom Flange Width"=370.84   "Bottom Flange Thickness"=21.844   "Fillet Radius"=15.239999999999995   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Red   GUID=e8ac1898-c4ad-4d85-a9d8-4d2c0b5aed33
+   Name=W14X120   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W14X120   "Total Depth"=368.3   "Top Flange Width"=373.38   "Top Flange Thickness"=23.875999999999998   "Web Thickness"=14.985999999999999 _
+        "Bottom Flange Width"=373.38   "Bottom Flange Thickness"=23.875999999999998   "Fillet Radius"=15.240000000000002   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Cyan   GUID=6c1b0cb1-990f-487b-b380-f3fc4a7fa951
+   Name=W14X132   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W14X132   "Total Depth"=373.38   "Top Flange Width"=373.38   "Top Flange Thickness"=26.162000000000003   "Web Thickness"=16.383 _
+        "Bottom Flange Width"=373.38   "Bottom Flange Thickness"=26.162000000000003   "Fillet Radius"=15.239999999999998   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Blue   GUID=d7872e9b-6c44-40ba-bb11-ba1ad5735b1c
+   Name=W14X145   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W14X145   "Total Depth"=375.92   "Top Flange Width"=393.7   "Top Flange Thickness"=27.686000000000003   "Web Thickness"=17.272000000000002 _
+        "Bottom Flange Width"=393.7   "Bottom Flange Thickness"=27.686000000000003   "Fillet Radius"=15.239999999999998   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Gray8Dark   GUID=cd726f0e-e961-447b-8ea1-37d2c9eef55a
+   Name=W14X159   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W14X159   "Total Depth"=381   "Top Flange Width"=396.24   "Top Flange Thickness"=30.226   "Web Thickness"=18.923000000000002 _
+        "Bottom Flange Width"=396.24   "Bottom Flange Thickness"=30.226   "Fillet Radius"=15.240000000000002   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Yellow   GUID=336179ff-bdce-4e31-bee0-ae3597ac6661
+   Name=W14X176   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W14X176   "Total Depth"=386.08   "Top Flange Width"=398.78   "Top Flange Thickness"=33.274   "Web Thickness"=21.082 _
+        "Bottom Flange Width"=398.78   "Bottom Flange Thickness"=33.274   "Fillet Radius"=15.239999999999995   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Magenta   GUID=9300e04d-6d54-4d6f-9088-127ca6772e80
+   Name=W14X193   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W14X193   "Total Depth"=393.7   "Top Flange Width"=398.78   "Top Flange Thickness"=36.576   "Web Thickness"=22.606 _
+        "Bottom Flange Width"=398.78   "Bottom Flange Thickness"=36.576   "Fillet Radius"=15.240000000000002   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Red   GUID=69451448-3602-4093-874a-a9360bbb351d
+   Name=W14X211   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W14X211   "Total Depth"=398.78   "Top Flange Width"=401.32000000000005   "Top Flange Thickness"=39.624   "Web Thickness"=24.892 _
+        "Bottom Flange Width"=401.32000000000005   "Bottom Flange Thickness"=39.624   "Fillet Radius"=15.240000000000002   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Cyan   GUID=186534f9-fd6c-4151-b525-3238664fe3fc
+   Name=W14X22   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W14X22   "Total Depth"=347.97999999999996   "Top Flange Width"=127   "Top Flange Thickness"=8.509   "Web Thickness"=5.8420000000000005 _
+        "Bottom Flange Width"=127   "Bottom Flange Thickness"=8.509   "Fillet Radius"=10.16   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1   "Mass Modifier"=1 _
+        "Weight Modifier"=1   Color=Cyan   GUID=4e00e81f-ba57-4e50-8435-4a15fe3b7e53
+   Name=W14X233   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W14X233   "Total Depth"=406.4   "Top Flange Width"=403.86   "Top Flange Thickness"=43.688   "Web Thickness"=27.178 _
+        "Bottom Flange Width"=403.86   "Bottom Flange Thickness"=43.688   "Fillet Radius"=15.239999999999995   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Green   GUID=9798f06c-27ec-4624-afc1-d00694b426f7
+   Name=W14X257   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W14X257   "Total Depth"=416.55999999999995   "Top Flange Width"=406.4   "Top Flange Thickness"=48.006   "Web Thickness"=29.971999999999998 _
+        "Bottom Flange Width"=406.4   "Bottom Flange Thickness"=48.006   "Fillet Radius"=15.240000000000009   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1   "Mass Modifier"=1 _
+        "Weight Modifier"=1   Color=Blue   GUID=1de8544f-c9b3-4352-9d36-39104b771396
+   Name=W14X26   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W14X26   "Total Depth"=353.06   "Top Flange Width"=127.76200000000001   "Top Flange Thickness"=10.668   "Web Thickness"=6.477 _
+        "Bottom Flange Width"=127.76200000000001   "Bottom Flange Thickness"=10.668   "Fillet Radius"=10.16   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1   "Mass Modifier"=1 _
+        "Weight Modifier"=1   Color=Green   GUID=dee68d03-2519-48da-958a-8d556369a2a6
+   Name=W14X283   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W14X283   "Total Depth"=424.18   "Top Flange Width"=408.94000000000005   "Top Flange Thickness"=52.577999999999996   "Web Thickness"=32.766 _
+        "Bottom Flange Width"=408.94000000000005   "Bottom Flange Thickness"=52.577999999999996   "Fillet Radius"=15.240000000000002   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1 _
+        "I33 Modifier"=1   "Mass Modifier"=1   "Weight Modifier"=1   Color=Gray8Dark   GUID=11e65881-faad-45b0-909b-26ebead3df00
+   Name=W14X30   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W14X30   "Total Depth"=350.52000000000004   "Top Flange Width"=170.942   "Top Flange Thickness"=9.779   "Web Thickness"=6.8580000000000005 _
+        "Bottom Flange Width"=170.942   "Bottom Flange Thickness"=9.779   "Fillet Radius"=10.16   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1   "Mass Modifier"=1 _
+        "Weight Modifier"=1   Color=Yellow   GUID=c604d8d5-1032-47f7-9afc-b6d791b79d13
+   Name=W14X311   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W14X311   "Total Depth"=434.34000000000003   "Top Flange Width"=411.47999999999996   "Top Flange Thickness"=57.403999999999996 _
+        "Web Thickness"=35.814   "Bottom Flange Width"=411.47999999999996   "Bottom Flange Thickness"=57.403999999999996   "Fillet Radius"=15.239999999999995   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1 _
+        "I22 Modifier"=1   "I33 Modifier"=1   "Mass Modifier"=1   "Weight Modifier"=1   Color=Yellow   GUID=09ebc2b2-05c0-497e-a467-eedde31da927
+   Name=W14X34   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W14X34   "Total Depth"=355.6   "Top Flange Width"=171.45   "Top Flange Thickness"=11.557   "Web Thickness"=7.239   "Bottom Flange Width"=171.45 _
+        "Bottom Flange Thickness"=11.557   "Fillet Radius"=10.159999999999998   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1   "Mass Modifier"=1   "Weight Modifier"=1 _
+        Color=Magenta   GUID=8e53152a-a2d6-452a-8b6d-c44b2c56d483
+   Name=W14X342   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W14X342   "Total Depth"=444.5   "Top Flange Width"=416.55999999999995   "Top Flange Thickness"=62.73800000000001   "Web Thickness"=39.116 _
+        "Bottom Flange Width"=416.55999999999995   "Bottom Flange Thickness"=62.73800000000001   "Fillet Radius"=15.239999999999988   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1 _
+        "I33 Modifier"=1   "Mass Modifier"=1   "Weight Modifier"=1   Color=Magenta   GUID=3edad0b2-0b66-4791-ad4e-75ad71549001
+   Name=W14X370   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W14X370   "Total Depth"=454.65999999999997   "Top Flange Width"=419.1   "Top Flange Thickness"=67.56400000000001   "Web Thickness"=42.164 _
+        "Bottom Flange Width"=419.1   "Bottom Flange Thickness"=67.56400000000001   "Fillet Radius"=15.239999999999995   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Red   GUID=cd730f6d-05b9-408c-ab3f-bc3b21f7a59c
+   Name=W14X38   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W14X38   "Total Depth"=358.14   "Top Flange Width"=171.958   "Top Flange Thickness"=13.081000000000001   "Web Thickness"=7.874 _
+        "Bottom Flange Width"=171.958   "Bottom Flange Thickness"=13.081000000000001   "Fillet Radius"=10.159999999999998   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Red   GUID=9efdfd28-d245-4606-9fc1-8ef19f3f8000
+   Name=W14X398   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W14X398   "Total Depth"=464.82000000000005   "Top Flange Width"=421.64000000000004   "Top Flange Thickness"=72.39   "Web Thickness"=44.958 _
+        "Bottom Flange Width"=421.64000000000004   "Bottom Flange Thickness"=72.39   "Fillet Radius"=14.986000000000004   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Cyan   GUID=681356c0-ac75-4300-9a15-6f55818d580c
+   Name=W14X426   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W14X426   "Total Depth"=474.97999999999996   "Top Flange Width"=424.18   "Top Flange Thickness"=77.21600000000001 _
+        "Web Thickness"=47.751999999999995   "Bottom Flange Width"=424.18   "Bottom Flange Thickness"=77.21600000000001   "Fillet Radius"=14.98599999999999   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1 _
+        "I22 Modifier"=1   "I33 Modifier"=1   "Mass Modifier"=1   "Weight Modifier"=1   Color=Green   GUID=a6aa2380-048a-4593-b5e4-34eeb1a971bf
+   Name=W14X43   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W14X43   "Total Depth"=347.97999999999996   "Top Flange Width"=203.2   "Top Flange Thickness"=13.462000000000002   "Web Thickness"=7.747 _
+        "Bottom Flange Width"=203.2   "Bottom Flange Thickness"=13.462000000000002   "Fillet Radius"=14.986000000000002   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Red   GUID=ce666a00-a37e-43fd-a819-9c351e54e8b5
+   Name=W14X455   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W14X455   "Total Depth"=482.6   "Top Flange Width"=426.72   "Top Flange Thickness"=81.534   "Web Thickness"=51.308 _
+        "Bottom Flange Width"=426.72   "Bottom Flange Thickness"=81.534   "Fillet Radius"=15.239999999999995   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Blue   GUID=c94fc517-dab0-481c-8677-00ee892fcd98
+   Name=W14X48   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W14X48   "Total Depth"=350.52000000000004   "Top Flange Width"=203.962   "Top Flange Thickness"=15.113   "Web Thickness"=8.636000000000001 _
+        "Bottom Flange Width"=203.962   "Bottom Flange Thickness"=15.113   "Fillet Radius"=15.113   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1   "Mass Modifier"=1 _
+        "Weight Modifier"=1   Color=Cyan   GUID=e469d21b-cdfb-4c67-bfdd-a379490fb62a
+   Name=W14X500   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W14X500   "Total Depth"=497.84000000000003   "Top Flange Width"=431.8   "Top Flange Thickness"=88.9   "Web Thickness"=55.626 _
+        "Bottom Flange Width"=431.8   "Bottom Flange Thickness"=88.9   "Fillet Radius"=15.23999999999998   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1   "Mass Modifier"=1 _
+        "Weight Modifier"=1   Color=Gray8Dark   GUID=4ba2c24d-7590-49d3-b3d5-4814764bd965
+   Name=W14X53   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W14X53   "Total Depth"=353.06   "Top Flange Width"=204.72400000000002   "Top Flange Thickness"=16.764   "Web Thickness"=9.398 _
+        "Bottom Flange Width"=204.72400000000002   "Bottom Flange Thickness"=16.764   "Fillet Radius"=14.986   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Green   GUID=a82ed9e9-e756-4a70-ab85-708bcdb61d10
+   Name=W14X61   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W14X61   "Total Depth"=353.06   "Top Flange Width"=254   "Top Flange Thickness"=16.383   "Web Thickness"=9.525   "Bottom Flange Width"=254 _
+        "Bottom Flange Thickness"=16.383   "Fillet Radius"=15.113   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1   "Mass Modifier"=1   "Weight Modifier"=1   Color=Blue   GUID=be08bfd8-3ce1-4bbb-bb3b-cc247a5f1dc1
+   Name=W14X68   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W14X68   "Total Depth"=355.6   "Top Flange Width"=254   "Top Flange Thickness"=18.288   "Web Thickness"=10.541   "Bottom Flange Width"=254 _
+        "Bottom Flange Thickness"=18.288   "Fillet Radius"=14.986   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1   "Mass Modifier"=1   "Weight Modifier"=1   Color=Gray8Dark   GUID=89d13ed1-1885-4f10-a90d-57c3f7a0630a
+   Name=W14X74   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W14X74   "Total Depth"=360.68   "Top Flange Width"=256.54   "Top Flange Thickness"=19.939   "Web Thickness"=11.43   "Bottom Flange Width"=256.54 _
+        "Bottom Flange Thickness"=19.939   "Fillet Radius"=15.113   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1   "Mass Modifier"=1   "Weight Modifier"=1   Color=Red   GUID=2672eafe-5c93-4508-b105-0a3ec7cbc6ba
+   Name=W14X82   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W14X82   "Total Depth"=363.22   "Top Flange Width"=256.54   "Top Flange Thickness"=21.717   "Web Thickness"=12.954   "Bottom Flange Width"=256.54 _
+        "Bottom Flange Thickness"=21.717   "Fillet Radius"=15.113   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1   "Mass Modifier"=1   "Weight Modifier"=1   Color=Cyan   GUID=e61a1634-6a30-468d-83ae-a7284c5b2b2f
+   Name=W14X90   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W14X90   "Total Depth"=355.6   "Top Flange Width"=368.3   "Top Flange Thickness"=18.034   "Web Thickness"=11.176   "Bottom Flange Width"=368.3 _
+        "Bottom Flange Thickness"=18.034   "Fillet Radius"=15.240000000000002   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1   "Mass Modifier"=1   "Weight Modifier"=1 _
+        Color=Yellow   GUID=59c1066b-619c-4d44-a4f2-55f0b15f78ca
+   Name=W14X99   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W14X99   "Total Depth"=360.68   "Top Flange Width"=370.84   "Top Flange Thickness"=19.812   "Web Thickness"=12.318999999999999 _
+        "Bottom Flange Width"=370.84   "Bottom Flange Thickness"=19.812   "Fillet Radius"=15.239999999999998   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Magenta   GUID=602e7323-5f74-4672-944c-8819da08a149
+   Name=W16X26   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W16X26   "Total Depth"=398.78   "Top Flange Width"=139.7   "Top Flange Thickness"=8.763   "Web Thickness"=6.35   "Bottom Flange Width"=139.7 _
+        "Bottom Flange Thickness"=8.763   "Fillet Radius"=10.2108   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1   "Mass Modifier"=1   "Weight Modifier"=1   Color=Cyan   GUID=77bd11b2-6955-49f8-985d-a44212feeab6
+   Name=W16X31   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W16X31   "Total Depth"=403.86   "Top Flange Width"=140.46200000000002   "Top Flange Thickness"=11.176   "Web Thickness"=6.985 _
+        "Bottom Flange Width"=140.46200000000002   "Bottom Flange Thickness"=11.176   "Fillet Radius"=10.2108   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Green   GUID=660bb0a1-55da-4db7-a7bc-4796e4737ed8
+   Name=W16X36   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W16X36   "Total Depth"=403.86   "Top Flange Width"=177.54600000000002   "Top Flange Thickness"=10.922   "Web Thickness"=7.492999999999999 _
+        "Bottom Flange Width"=177.54600000000002   "Bottom Flange Thickness"=10.922   "Fillet Radius"=10.210799999999999   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Blue   GUID=ef6cace2-77ed-4587-a1b0-1acd9fcf2346
+   Name=W18X35   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W18X35   "Total Depth"=449.58   "Top Flange Width"=152.4   "Top Flange Thickness"=10.795   "Web Thickness"=7.62   "Bottom Flange Width"=152.4 _
+        "Bottom Flange Thickness"=10.795   "Fillet Radius"=10.2108   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1   "Mass Modifier"=1   "Weight Modifier"=1   Color=Green   GUID=1c3ea1c4-c3b0-4882-b579-53242a2bd63b
+   Name=W18X40   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W18X40   "Total Depth"=454.65999999999997   "Top Flange Width"=152.908   "Top Flange Thickness"=13.335   "Web Thickness"=8.001 _
+        "Bottom Flange Width"=152.908   "Bottom Flange Thickness"=13.335   "Fillet Radius"=10.210799999999999   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Blue   GUID=39c7df8c-c09e-4993-a15f-afc02e4dfed6
+   Name=W18X46   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W18X46   "Total Depth"=459.74000000000007   "Top Flange Width"=153.92399999999998   "Top Flange Thickness"=15.366999999999999 _
+        "Web Thickness"=9.144   "Bottom Flange Width"=153.92399999999998   "Bottom Flange Thickness"=15.366999999999999   "Fillet Radius"=10.287   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1 _
+        "I33 Modifier"=1   "Mass Modifier"=1   "Weight Modifier"=1   Color=Gray8Dark   GUID=c62b7a57-e197-406b-a8ab-f21d3f208e9c
+   Name=W18X50   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W18X50   "Total Depth"=457.2   "Top Flange Width"=190.5   "Top Flange Thickness"=14.478   "Web Thickness"=9.017   "Bottom Flange Width"=190.5 _
+        "Bottom Flange Thickness"=14.478   "Fillet Radius"=10.2108   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1   "Mass Modifier"=1   "Weight Modifier"=1   Color=Gray8Dark   GUID=7d5f2a99-c880-4c98-826a-1a472cd6e212
+   Name=W18X55   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W18X55   "Total Depth"=459.74000000000007   "Top Flange Width"=191.262   "Top Flange Thickness"=16.002   "Web Thickness"=9.906 _
+        "Bottom Flange Width"=191.262   "Bottom Flange Thickness"=16.002   "Fillet Radius"=10.160000000000004   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Yellow   GUID=3ff5fdd8-b513-4c75-a102-4aff897e7f28
+   Name=W18X60   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W18X60   "Total Depth"=462.28   "Top Flange Width"=192.024   "Top Flange Thickness"=17.653   "Web Thickness"=10.541 _
+        "Bottom Flange Width"=192.024   "Bottom Flange Thickness"=17.653   "Fillet Radius"=10.287000000000003   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Magenta   GUID=268ac233-a3d4-4cc3-b787-753fac64c7f8
+   Name=W21X44   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W21X44   "Total Depth"=525.78   "Top Flange Width"=165.1   "Top Flange Thickness"=11.43   "Web Thickness"=8.889999999999999 _
+        "Bottom Flange Width"=165.1   "Bottom Flange Thickness"=11.43   "Fillet Radius"=12.7   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1   "Mass Modifier"=1 _
+        "Weight Modifier"=1   Color=Gray8Dark   GUID=5d5fa2da-1d4e-4cd6-a076-6ee4bf2b5bf0
+   Name=W21X50   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W21X50   "Total Depth"=528.32   "Top Flange Width"=165.862   "Top Flange Thickness"=13.589   "Web Thickness"=9.652000000000001 _
+        "Bottom Flange Width"=165.862   "Bottom Flange Thickness"=13.589   "Fillet Radius"=12.827   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1   "Mass Modifier"=1 _
+        "Weight Modifier"=1   Color=Yellow   GUID=78bc7f6a-72e6-465e-ba05-7af06a422a06
+   Name=W21X55   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W21X55   "Total Depth"=528.32   "Top Flange Width"=208.788   "Top Flange Thickness"=13.2588   "Web Thickness"=9.525 _
+        "Bottom Flange Width"=208.788   "Bottom Flange Thickness"=13.2588   "Fillet Radius"=12.6492   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1   "Mass Modifier"=1 _
+        "Weight Modifier"=1   Color=Red   GUID=0ad7885d-f447-48b9-bcbd-7044ed5f118c
+   Name=W21X57   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W21X57   "Total Depth"=535.94   "Top Flange Width"=166.624   "Top Flange Thickness"=16.51   "Web Thickness"=10.287 _
+        "Bottom Flange Width"=166.624   "Bottom Flange Thickness"=16.51   "Fillet Radius"=12.699999999999996   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Cyan   GUID=93f6e40d-efae-496b-9f68-bf63111624a7
+   Name=W21X62   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W21X62   "Total Depth"=533.4   "Top Flange Width"=209.29600000000002   "Top Flange Thickness"=15.621   "Web Thickness"=10.16 _
+        "Bottom Flange Width"=209.29600000000002   "Bottom Flange Thickness"=15.621   "Fillet Radius"=12.827000000000004   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Green   GUID=2895a207-8113-4c06-b274-9fdb52144c28
+   Name=W21X68   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W21X68   "Total Depth"=535.94   "Top Flange Width"=210.058   "Top Flange Thickness"=17.399   "Web Thickness"=10.922 _
+        "Bottom Flange Width"=210.058   "Bottom Flange Thickness"=17.399   "Fillet Radius"=12.826999999999998   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Blue   GUID=f5239592-e8d5-45fb-bac6-99977556912b
+   Name=W24X55   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W24X55   "Total Depth"=599.44   "Top Flange Width"=178.054   "Top Flange Thickness"=12.827   "Web Thickness"=10.033000000000001 _
+        "Bottom Flange Width"=178.054   "Bottom Flange Thickness"=12.827   "Fillet Radius"=12.827   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1   "Mass Modifier"=1 _
+        "Weight Modifier"=1   Color=Magenta   GUID=ad55c2fb-d5c1-4a57-a836-42e60a1109df
+   Name=W24X62   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W24X62   "Total Depth"=601.98   "Top Flange Width"=178.816   "Top Flange Thickness"=14.985999999999999   "Web Thickness"=10.922 _
+        "Bottom Flange Width"=178.816   "Bottom Flange Thickness"=14.985999999999999   "Fillet Radius"=12.700000000000005   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Gray8Dark   GUID=cf892fd6-54d4-463c-98af-33322113e972
+   Name=W24X68   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W24X68   "Total Depth"=601.98   "Top Flange Width"=227.83800000000002   "Top Flange Thickness"=14.859   "Web Thickness"=10.541 _
+        "Bottom Flange Width"=227.83800000000002   "Bottom Flange Thickness"=14.859   "Fillet Radius"=12.827000000000004   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Yellow   GUID=09ba55aa-f54a-4528-91e4-4e49a343b190
+   Name=W24X76   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W24X76   "Total Depth"=607.06   "Top Flange Width"=228.346   "Top Flange Thickness"=17.272000000000002   "Web Thickness"=11.176 _
+        "Bottom Flange Width"=228.346   "Bottom Flange Thickness"=17.272000000000002   "Fillet Radius"=12.699999999999996   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Yellow   GUID=a587b4c6-a498-4440-988d-bb49fa1318cb
+   Name=W24X84   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W24X84   "Total Depth"=612.1400000000001   "Top Flange Width"=229.108   "Top Flange Thickness"=19.558   "Web Thickness"=11.937999999999999 _
+        "Bottom Flange Width"=229.108   "Bottom Flange Thickness"=19.558   "Fillet Radius"=12.700000000000003   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Magenta   GUID=5d9ef8ea-a6f3-4c74-a132-4411ea74ed01
+   Name=W24X94   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W24X94   "Total Depth"=617.22   "Top Flange Width"=230.37800000000001   "Top Flange Thickness"=22.225   "Web Thickness"=13.081000000000001 _
+        "Bottom Flange Width"=230.37800000000001   "Bottom Flange Thickness"=22.225   "Fillet Radius"=12.826999999999998   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Red   GUID=dd32898a-51e6-4d60-bef0-b3fa87c900ad
+   Name=W27X102   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W27X102   "Total Depth"=688.34   "Top Flange Width"=254   "Top Flange Thickness"=21.082   "Web Thickness"=13.081000000000001 _
+        "Bottom Flange Width"=254   "Bottom Flange Thickness"=21.082   "Fillet Radius"=15.239999999999995   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1   "Mass Modifier"=1 _
+        "Weight Modifier"=1   Color=Green   GUID=94d6b963-0eec-43c7-9d80-f2e4516d010d
+   Name=W27X114   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W27X114   "Total Depth"=693.4200000000001   "Top Flange Width"=256.54   "Top Flange Thickness"=23.622   "Web Thickness"=14.478 _
+        "Bottom Flange Width"=256.54   "Bottom Flange Thickness"=23.622   "Fillet Radius"=15.240000000000002   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Blue   GUID=e1afbe3c-08a0-4b21-af02-98b681f97402
+   Name=W27X129   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W27X129   "Total Depth"=701.0400000000001   "Top Flange Width"=254   "Top Flange Thickness"=27.94   "Web Thickness"=15.494 _
+        "Bottom Flange Width"=254   "Bottom Flange Thickness"=27.94   "Fillet Radius"=15.239999999999998   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1   "Mass Modifier"=1 _
+        "Weight Modifier"=1   Color=Gray8Dark   GUID=5a1f72d8-b7cb-4c0d-83a8-6f63c4ee3276
+   Name=W27X84   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W27X84   "Total Depth"=678.18   "Top Flange Width"=254   "Top Flange Thickness"=16.256   "Web Thickness"=11.684000000000001 _
+        "Bottom Flange Width"=254   "Bottom Flange Thickness"=16.256   "Fillet Radius"=15.239999999999998   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1   "Mass Modifier"=1 _
+        "Weight Modifier"=1   Color=Magenta   GUID=e2a5b714-8fd9-4110-8cf8-9330de689ffe
+   Name=W27X94   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W27X94   "Total Depth"=683.26   "Top Flange Width"=254   "Top Flange Thickness"=18.923000000000002   "Web Thickness"=12.446 _
+        "Bottom Flange Width"=254   "Bottom Flange Thickness"=18.923000000000002   "Fillet Radius"=15.113   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1   "Mass Modifier"=1 _
+        "Weight Modifier"=1   Color=Cyan   GUID=89bd7300-ec0e-4b1d-b7f1-7d275ba453d2
+   Name=W30X108   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W30X108   "Total Depth"=756.9200000000001   "Top Flange Width"=266.7   "Top Flange Thickness"=19.304000000000002 _
+        "Web Thickness"=13.843000000000002   "Bottom Flange Width"=266.7   "Bottom Flange Thickness"=19.304000000000002   "Fillet Radius"=16.509999999999998   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1 _
+        "I22 Modifier"=1   "I33 Modifier"=1   "Mass Modifier"=1   "Weight Modifier"=1   Color=Yellow   GUID=fb1dd27b-9254-42bb-980f-c930d8b04073
+   Name=W30X116   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W30X116   "Total Depth"=762   "Top Flange Width"=266.7   "Top Flange Thickness"=21.59   "Web Thickness"=14.350999999999999 _
+        "Bottom Flange Width"=266.7   "Bottom Flange Thickness"=21.59   "Fillet Radius"=16.51   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1   "Mass Modifier"=1 _
+        "Weight Modifier"=1   Color=Magenta   GUID=a71abb57-7369-410e-acb9-b215964a3215
+   Name=W30X124   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W30X124   "Total Depth"=767.08   "Top Flange Width"=266.7   "Top Flange Thickness"=23.622   "Web Thickness"=14.859   "Bottom Flange Width"=266.7 _
+        "Bottom Flange Thickness"=23.622   "Fillet Radius"=16.510000000000005   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1   "Mass Modifier"=1   "Weight Modifier"=1 _
+        Color=Red   GUID=d599eb0a-72a3-43d6-ba5f-011c59da05c5
+   Name=W30X132   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W30X132   "Total Depth"=769.62   "Top Flange Width"=266.7   "Top Flange Thickness"=25.4   "Web Thickness"=15.621   "Bottom Flange Width"=266.7 _
+        "Bottom Flange Thickness"=25.4   "Fillet Radius"=16.509999999999998   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1   "Mass Modifier"=1   "Weight Modifier"=1 _
+        Color=Cyan   GUID=52d9af3b-17e4-4ced-848d-63c3a6fd7e3b
+   Name=W30X90   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W30X90   "Total Depth"=749.3   "Top Flange Width"=264.16   "Top Flange Thickness"=15.494   "Web Thickness"=11.937999999999999 _
+        "Bottom Flange Width"=264.16   "Bottom Flange Thickness"=15.494   "Fillet Radius"=16.509999999999998   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Red   GUID=41d9848b-6ca1-4192-b787-f81be6eda920
+   Name=W30X99   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W30X99   "Total Depth"=754.38   "Top Flange Width"=266.7   "Top Flange Thickness"=17.018   "Web Thickness"=13.208   "Bottom Flange Width"=266.7 _
+        "Bottom Flange Thickness"=17.018   "Fillet Radius"=16.509999999999998   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1   "Mass Modifier"=1   "Weight Modifier"=1 _
+        Color=Cyan   GUID=02db9ffd-6ad4-41a7-a093-6d5f96489ba8
+   Name=W33X118   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W33X118   "Total Depth"=835.66   "Top Flange Width"=292.1   "Top Flange Thickness"=18.796   "Web Thickness"=13.97   "Bottom Flange Width"=292.1 _
+        "Bottom Flange Thickness"=18.796   "Fillet Radius"=17.78   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1   "Mass Modifier"=1   "Weight Modifier"=1   Color=Green   GUID=745b5a46-5176-486e-a6f4-7c6d4eba6e91
+   Name=W33X130   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W33X130   "Total Depth"=840.74   "Top Flange Width"=292.1   "Top Flange Thickness"=21.717   "Web Thickness"=14.732   "Bottom Flange Width"=292.1 _
+        "Bottom Flange Thickness"=21.717   "Fillet Radius"=17.907000000000004   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1   "Mass Modifier"=1   "Weight Modifier"=1 _
+        Color=Green   GUID=12bb525c-7d74-4377-adda-f7a0897fe32e
+   Name=W33X141   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W33X141   "Total Depth"=845.8199999999999   "Top Flange Width"=292.1   "Top Flange Thickness"=24.384   "Web Thickness"=15.366999999999999 _
+        "Bottom Flange Width"=292.1   "Bottom Flange Thickness"=24.384   "Fillet Radius"=17.78   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1   "Mass Modifier"=1 _
+        "Weight Modifier"=1   Color=Blue   GUID=842f1cc8-6777-4cfa-8fc3-032685102821
+   Name=W33X152   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W33X152   "Total Depth"=850.9   "Top Flange Width"=294.64   "Top Flange Thickness"=26.924000000000003   "Web Thickness"=16.129 _
+        "Bottom Flange Width"=294.64   "Bottom Flange Thickness"=26.924000000000003   "Fillet Radius"=17.779999999999998   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Gray8Dark   GUID=6408768f-2bb2-4e3c-b559-d20cc0b0d6da
+   Name=W36X135   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W36X135   "Total Depth"=904.24   "Top Flange Width"=304.8   "Top Flange Thickness"=20.066000000000003   "Web Thickness"=15.24 _
+        "Bottom Flange Width"=304.8   "Bottom Flange Thickness"=20.066000000000003   "Fillet Radius"=19.049999999999997   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Blue   GUID=098b4e78-9dd5-4a97-ac6e-021939ab8274
+   Name=W36X150   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W36X150   "Total Depth"=911.86   "Top Flange Width"=304.8   "Top Flange Thickness"=23.875999999999998   "Web Thickness"=15.875 _
+        "Bottom Flange Width"=304.8   "Bottom Flange Thickness"=23.875999999999998   "Fillet Radius"=19.050000000000004   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Yellow   GUID=004e8a37-f06d-414e-8c52-031af17c6329
+   Name=W36X160   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W36X160   "Total Depth"=914.4   "Top Flange Width"=304.8   "Top Flange Thickness"=25.908   "Web Thickness"=16.51   "Bottom Flange Width"=304.8 _
+        "Bottom Flange Thickness"=25.908   "Fillet Radius"=19.049999999999997   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1   "Mass Modifier"=1   "Weight Modifier"=1 _
+        Color=Magenta   GUID=32a39e77-89f3-459a-a591-12c5fa92c753
+   Name=W36X170   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W36X170   "Total Depth"=919.4800000000001   "Top Flange Width"=304.8   "Top Flange Thickness"=27.94   "Web Thickness"=17.272000000000002 _
+        "Bottom Flange Width"=304.8   "Bottom Flange Thickness"=27.94   "Fillet Radius"=19.05   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1   "Mass Modifier"=1 _
+        "Weight Modifier"=1   Color=Red   GUID=7f061bd5-d5f6-4eec-a45c-4b11f6a2fd25
+   Name=W36X182   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W36X182   "Total Depth"=922.02   "Top Flange Width"=307.34   "Top Flange Thickness"=29.971999999999998   "Web Thickness"=18.415 _
+        "Bottom Flange Width"=307.34   "Bottom Flange Thickness"=29.971999999999998   "Fillet Radius"=19.05   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1   "Mass Modifier"=1 _
+        "Weight Modifier"=1   Color=Cyan   GUID=53fe3dd9-78e9-4b84-b3ad-1187be575575
+   Name=W8X31   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W8X31   "Total Depth"=203.2   "Top Flange Width"=203.2   "Top Flange Thickness"=11.049   "Web Thickness"=7.239   "Bottom Flange Width"=203.2 _
+        "Bottom Flange Thickness"=11.049   "Fillet Radius"=10.0076   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1   "Mass Modifier"=1   "Weight Modifier"=1   Color=Green   GUID=3cf77339-f18a-49bd-b67c-edfd87f1533b
+   Name=W8X35   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W8X35   "Total Depth"=206.248   "Top Flange Width"=203.708   "Top Flange Thickness"=12.573   "Web Thickness"=7.874   "Bottom Flange Width"=203.708 _
+        "Bottom Flange Thickness"=12.573   "Fillet Radius"=10.0076   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1   "Mass Modifier"=1   "Weight Modifier"=1   Color=Blue   GUID=e5c28120-8990-4b0a-a9cc-c38dd2902299
+   Name=W8X40   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W8X40   "Total Depth"=209.55   "Top Flange Width"=204.978   "Top Flange Thickness"=14.224000000000002   "Web Thickness"=9.144 _
+        "Bottom Flange Width"=204.978   "Bottom Flange Thickness"=14.224000000000002   "Fillet Radius"=10.007599999999998   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1 _
+        "Mass Modifier"=1   "Weight Modifier"=1   Color=Gray8Dark   GUID=af84ddb4-654e-4f88-8f32-5b5438926cd3
+   Name=W8X48   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W8X48   "Total Depth"=215.9   "Top Flange Width"=205.994   "Top Flange Thickness"=17.399   "Web Thickness"=10.16   "Bottom Flange Width"=205.994 _
+        "Bottom Flange Thickness"=17.399   "Fillet Radius"=10.033000000000001   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1   "Mass Modifier"=1   "Weight Modifier"=1 _
+        Color=Yellow   GUID=a19137dd-0a9f-4fb4-992c-5698dadd037a
+   Name=W8X58   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W8X58   "Total Depth"=222.25   "Top Flange Width"=208.788   "Top Flange Thickness"=20.574   "Web Thickness"=12.954   "Bottom Flange Width"=208.788 _
+        "Bottom Flange Thickness"=20.574   "Fillet Radius"=9.905999999999999   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1   "I33 Modifier"=1   "Mass Modifier"=1   "Weight Modifier"=1 _
+        Color=Magenta   GUID=e41bc083-06d0-4835-9e5a-6e7650dd7c77
+   Name=W8X67   Material=A992Fy50   "From File?"=Yes   "File Name"=AISC14   "Section in File"=W8X67   "Total Depth"=228.6   "Top Flange Width"=210.31199999999998   "Top Flange Thickness"=23.749000000000002   "Web Thickness"=14.478 _
+        "Bottom Flange Width"=210.31199999999998   "Bottom Flange Thickness"=23.749000000000002   "Fillet Radius"=10.033000000000001   "Area Modifier"=1   "As2 Modifier"=1   "As3 Modifier"=1   "J Modifier"=1   "I22 Modifier"=1 _
+        "I33 Modifier"=1   "Mass Modifier"=1   "Weight Modifier"=1   Color=Red   GUID=3087b3d3-ceeb-45d3-82da-bcecb1dfa5a7
+ 
+TABLE:  "GRID DEFINITIONS - GENERAL"
+   Name=G1   Type=Cartesian   Ux=0   Uy=0   Rz=0   "Datum Name"=Base   "Story Name Above"=Story1   "Model Datum"=0   "Story Height Above"=3600   "Bubble Size"=1250   Color=Gray6   GUID=35af8984-2adc-47d6-8722-3382b1a579d5
+ 
+TABLE:  "GRID DEFINITIONS - GRID LINES"
+   Name=G1   "Grid Line Type"="X (Cartesian)"   ID=A   Ordinate=0   "Bubble Location"=End   Visible=Yes
+   Name=G1   "Grid Line Type"="X (Cartesian)"   ID=B   Ordinate=6599.999999999999   "Bubble Location"=End   Visible=Yes
+   Name=G1   "Grid Line Type"="X (Cartesian)"   ID=C   Ordinate=13199.999999999998   "Bubble Location"=End   Visible=Yes
+   Name=G1   "Grid Line Type"="Y (Cartesian)"   ID=1   Ordinate=0   "Bubble Location"=Start   Visible=Yes
+   Name=G1   "Grid Line Type"="Y (Cartesian)"   ID=2   Ordinate=6200   "Bubble Location"=Start   Visible=Yes
+   Name=G1   "Grid Line Type"="Y (Cartesian)"   ID=3   Ordinate=12400   "Bubble Location"=Start   Visible=Yes
+ 
+TABLE:  "GROUP DEFINITIONS"
+   Name=All   Color=Yellow   "Steel Design?"=No   "Concrete Design?"=No   "Composite Design?"=No   GUID=1b0aac64-10b7-4f39-bd73-74cdec63f94f
+ 
+TABLE:  "JOINT ASSIGNMENTS - RESTRAINTS"
+   UniqueName=13   UX=Yes   UY=Yes   UZ=Yes   RX=Yes   RY=Yes   RZ=Yes
+   UniqueName=14   UX=Yes   UY=Yes   UZ=Yes   RX=Yes   RY=Yes   RZ=Yes
+   UniqueName=16   UX=Yes   UY=Yes   UZ=Yes   RX=Yes   RY=Yes   RZ=Yes
+   UniqueName=17   UX=Yes   UY=Yes   UZ=Yes   RX=Yes   RY=Yes   RZ=Yes
+   UniqueName=19   UX=Yes   UY=Yes   UZ=Yes   RX=Yes   RY=Yes   RZ=Yes
+   UniqueName=21   UX=Yes   UY=Yes   UZ=Yes   RX=Yes   RY=Yes   RZ=Yes
+   UniqueName=23   UX=Yes   UY=Yes   UZ=Yes   RX=Yes   RY=Yes   RZ=Yes
+   UniqueName=24   UX=Yes   UY=Yes   UZ=Yes   RX=Yes   RY=Yes   RZ=Yes
+   UniqueName=26   UX=Yes   UY=Yes   UZ=Yes   RX=Yes   RY=Yes   RZ=Yes
+ 
+TABLE:  "LINK PROPERTY DEFINITIONS - LINEAR"
+   Name=Link1   "U1 Status"=Active   "U2 Status"=Inactive   "U3 Status"=Inactive   "R1 Status"=Inactive   R2Status=Inactive   "R3 Status"=Inactive   "Stiffness U1"=1   "Damping U1"=0   Mass=0   Weight=0   "Rotational Inertia 1"=0 _
+        "Rotational Inertia 2"=0   "Rotational Inertia 3"=0   "Length for Line Spring"=1000   "Area for Area Spring"=1000000   "P-Delta M2I"=0   "P-Delta M2J"=0   "P-Delta M3I"=0   "P-Delta M3J"=0   "Stiffness Damping Factor"=1   GUID=436deb51-a373-4f81-9f95-437ba789c1c3
+ 
+TABLE:  "LOAD CASE DEFINITIONS - HYPERSTATIC"
+   Name=Hyperstatic   "Base Case"=PT_Final   "Support Type"=Springs   "Relative SF"=1   "Design Type"="Program Determined"   GUID=0a0b3cb8-0478-4df5-9315-ec1bb530ac40
+ 
+TABLE:  "LOAD CASE DEFINITIONS - LINEAR STATIC"
+   Name=Dead   "Exclude Group"=None   "Initial Condition"=Unstressed   "Load Type"=Load   "Load Name"=Dead   "Load SF"=1   "Design Type"="Program Determined"   GUID=711e7eb5-d6a6-49ad-be8a-d25c953cdc8d
+   Name=Live   "Exclude Group"=None   "Initial Condition"=Unstressed   "Load Type"=Load   "Load Name"=Live   "Load SF"=1   "Design Type"="Program Determined"   GUID=40171ea4-f624-48b7-8bfa-8f8dcbbc39f8
+   Name=PT_Final   "Exclude Group"=None   "Initial Condition"="Nonlinear Case"   "Nonlinear Case"=None   "Load Type"=Load   "Load Name"=PT_Final   "Load SF"=1   "Design Type"="Program Determined"   GUID=39be831f-7052-47f7-b702-ad6438fa1b20
+   Name=PT_Init   "Exclude Group"=None   "Initial Condition"="Nonlinear Case"   "Nonlinear Case"=None   "Load Type"=Load   "Load Name"=PT_Init   "Load SF"=1   "Design Type"="Program Determined"   GUID=c574bf42-f045-47b1-8d77-efdb299ab09f
+   Name=SDL   "Exclude Group"=None   "Initial Condition"="Nonlinear Case"   "Nonlinear Case"=None   "Load Type"=Load   "Load Name"=SDL   "Load SF"=1   "Design Type"="Program Determined"   GUID=bcab9fc7-a6ed-4611-b22c-40e37da549f4
+ 
+TABLE:  "LOAD CASE DEFINITIONS - NONLINEAR STATIC"
+   Name=NL_CRACKED   "Mass Source"=Previous   "Initial Condition"="Nonlinear Case"   "Nonlinear Case"=None   "Load Type"=Load   "Load Name"=Dead   "Load SF"=1   "Geometric Nonlinearity"=None   "Results Type"="Final State" _
+        "Max Total Steps"=200   "Max Null Steps"=50   "Max CS Iterations"=10   "Max NR Iterations"=40   "Iteration Tolerance"=0.0001   "Line Search?"=No   "Design Type"="Program Determined"   GUID=c0e3bc12-8801-4d0c-b98a-4bdd0bd9e205
+   Name=NL_CRACKED   "Load Type"=Load   "Load Name"=SDL   "Load SF"=1
+   Name=NL_CRACKED   "Load Type"=Load   "Load Name"=Live   "Load SF"=0.3
+   Name=NL_LT_CRACKED   "Mass Source"=Previous   "Initial Condition"="Nonlinear Case"   "Nonlinear Case"=None   "Load Type"=Load   "Load Name"=Dead   "Load SF"=1   "Geometric Nonlinearity"=None   "Results Type"="Final State" _
+        "Max Total Steps"=200   "Max Null Steps"=50   "Max CS Iterations"=10   "Max NR Iterations"=40   "Iteration Tolerance"=0.0001   "Line Search?"=No   "Design Type"="Program Determined"   GUID=3db8f8f8-ccf2-4604-b5c6-d80987e28b4e
+   Name=NL_LT_CRACKED   "Load Type"=Load   "Load Name"=SDL   "Load SF"=1
+   Name=NL_LT_CRACKED   "Load Type"=Load   "Load Name"=Live   "Load SF"=0.3
+ 
+TABLE:  "LOAD COMBINATION DEFINITIONS"
+   Name=DConI1   Type="Linear Add"   "Is Auto"=Yes   "Load Name"=Dead   SF=1   GUID=ba8eae8a-8a26-47c7-9bd9-3a9dd01e5066   Notes="Dead + Construction Live  [Initial]"
+   Name=DConI1   "Load Name"=PT_Init   SF=1
+   Name=DConL1   Type="Linear Add"   "Is Auto"=Yes   "Load Name"=Dead   SF=1   GUID=f5d85318-13b5-40d1-939a-cde9b586734e   Notes="Dead  [Sustained]"
+   Name=DConL1   "Load Name"=PT_Final   SF=1
+   Name=DConL1   "Load Name"=SDL   SF=1
+   Name=DConL2   Type="Linear Add"   "Is Auto"=Yes   "Load Name"=Dead   SF=1   GUID=579972b2-cbe7-4891-a5db-ac594814709e   Notes="Dead + Live  [Sustained]"
+   Name=DConL2   "Load Name"=Live   SF=0.5
+   Name=DConL2   "Load Name"=PT_Final   SF=1
+   Name=DConL2   "Load Name"=SDL   SF=1
+   Name=DConN1   Type="Linear Add"   "Is Auto"=Yes   "Load Name"=Dead   SF=1   GUID=8239ce8d-ca9e-4748-9a02-b595277ff326   Notes="Dead  [Normal]"
+   Name=DConN1   "Load Name"=PT_Final   SF=1
+   Name=DConN1   "Load Name"=SDL   SF=1
+   Name=DConN2   Type="Linear Add"   "Is Auto"=Yes   "Load Name"=Dead   SF=1   GUID=68809d4b-fa7c-4810-b39a-1ef95594889c   Notes="Dead + Live  [Normal]"
+   Name=DConN2   "Load Name"=Live   SF=1
+   Name=DConN2   "Load Name"=PT_Final   SF=1
+   Name=DConN2   "Load Name"=SDL   SF=1
+   Name=DConS1   Type="Linear Add"   "Is Auto"=Yes   "Load Name"=Dead   SF=1.1   GUID=3f05bb7a-3c58-4a11-a711-755cb53b26a5   Notes="Dead + Hyperstatic  [Strength]"
+   Name=DConS1   "Load Name"=SDL   SF=1.1
+   Name=DConS1   "Load Name"=Hyperstatic   SF=1
+   Name=DConS2   Type="Linear Add"   "Is Auto"=Yes   "Load Name"=Dead   SF=1.1   GUID=b2172fee-ca07-4344-beb2-ade902bb5a8d   Notes="Dead + Live + Hyperstatic  [Strength]"
+   Name=DConS2   "Load Name"=Live   SF=1.3
+   Name=DConS2   "Load Name"=SDL   SF=1.1
+   Name=DConS2   "Load Name"=Hyperstatic   SF=1
+   Name=SLS_CHAR   Type="Linear Add"   "Is Auto"=No   "Load Name"=Dead   SF=1   GUID=3b467908-a5fd-4713-a572-1862dea03d9c
+   Name=SLS_CHAR   "Load Name"=SDL   SF=1
+   Name=SLS_CHAR   "Load Name"=Live   SF=1
+   Name=SLS_CHAR   "Load Name"=PT_Final   SF=1
+   Name=SLS_FREQ   Type="Linear Add"   "Is Auto"=No   "Load Name"=Dead   SF=1   GUID=04885dde-9155-493d-9d30-55752eeb7730
+   Name=SLS_FREQ   "Load Name"=SDL   SF=1
+   Name=SLS_FREQ   "Load Name"=Live   SF=0.5
+   Name=SLS_FREQ   "Load Name"=PT_Final   SF=1
+   Name=SLS_QP   Type="Linear Add"   "Is Auto"=No   "Load Name"=Dead   SF=1   GUID=b0845241-3172-4018-a03c-cd5759d2dfb5
+   Name=SLS_QP   "Load Name"=SDL   SF=1
+   Name=SLS_QP   "Load Name"=Live   SF=0.3
+   Name=SLS_QP   "Load Name"=PT_Final   SF=1
+   Name=TRANSFER   Type="Linear Add"   "Is Auto"=No   "Load Name"=Dead   SF=1   GUID=450c3c01-9552-4b01-bc86-d858da1d03b2
+   Name=TRANSFER   "Load Name"=PT_Init   SF=1
+   Name=ULS_PT   Type="Linear Add"   "Is Auto"=No   "Load Name"=Dead   SF=1.15   GUID=e1683ea5-4681-4f0c-b5a6-eb03c9b21814
+   Name=ULS_PT   "Load Name"=SDL   SF=1.2
+   Name=ULS_PT   "Load Name"=Live   SF=1.3
+   Name=ULS_PT   "Load Name"=Hyperstatic   SF=1
+ 
+TABLE:  "LOAD PATTERN DEFINITIONS"
+   Name=~LLRF   "Is Auto Load"=No   Type=Other   "Self Weight Multiplier"=0   GUID=20749c62-bb7e-4328-b379-3e7ea4020738
+   Name=Dead   "Is Auto Load"=No   Type=Dead   "Self Weight Multiplier"=1   GUID=a77c65a4-c701-4fc3-8160-811f390d4dce
+   Name=Live   "Is Auto Load"=No   Type=Live   "Self Weight Multiplier"=0   GUID=b93cd6f9-d954-4d48-aa18-44b15779f783
+   Name=PT_Final   "Is Auto Load"=No   Type=Prestress-Final   "Self Weight Multiplier"=0   GUID=7206ad3c-8d18-4943-ad29-3dc4e4096b35
+   Name=PT_Init   "Is Auto Load"=No   Type=Prestress-Transfer   "Self Weight Multiplier"=0   GUID=6d4b83cf-755f-4c12-ac05-f00650077934
+   Name=SDL   "Is Auto Load"=No   Type="Super Dead"   "Self Weight Multiplier"=0   GUID=c812711d-ad91-46d0-8b62-936673d55972
+ 
+TABLE:  "MASS SOURCE DEFINITION"
+   Name=MsSrc1   "Is Default"=Yes   "Include Lateral Mass?"=No   "Include Vertical Mass?"=Yes   "Lump Mass?"=Yes   "Source Self Mass?"=Yes   "Source Added Mass?"=Yes   "Source Load Patterns?"=No   "Move Mass Centroid?"=No   GUID=d9447e47-eebc-4571-b8b7-2d6b410c83a6
+ 
+TABLE:  "MATERIAL PROPERTIES - BASIC MECHANICAL PROPERTIES"
+   Material=4000Psi   DensityType=Weight   UnitWeight=2.356312161618545E-05   UnitMass=2.402769605589258E-09   E1=24855.578060051776   G12=10356.490858354908   U12=0.2   A1=9.9E-06
+   Material=A416Gr270   DensityType=Weight   UnitWeight=7.697286394226484E-05   UnitMass=7.849047379959925E-09   E1=196500.59985119975   A1=1.1699999999999998E-05
+   Material=A615Gr60   DensityType=Weight   UnitWeight=7.697286394226484E-05   UnitMass=7.849047379959925E-09   E1=199947.97879595764   A1=1.1699999999999998E-05
+   Material=A992Fy50   DensityType=Weight   UnitWeight=7.697286394226484E-05   UnitMass=7.849047379959925E-09   E1=199947.97879595764   G12=76903.06876767601   U12=0.3   A1=1.1699999999999998E-05
+   Material=ASTM_A416_Gr270   DensityType=Weight   UnitWeight=7.850000000000002E-05   UnitMass=8.004772108946003E-09   E1=195000.00000000003   G12=98250.29992559987   U12=0.3   A1=1E-05
+   Material=B35   DensityType=Weight   UnitWeight=2.5000000000000005E-05   UnitMass=2.5492904805560516E-09   E1=34500.00000000001   G12=10356.490858354908   U12=0.2   A1=1E-05
+   Material=CB400-V   DensityType=Weight   UnitWeight=7.850000000000002E-05   UnitMass=8.004772108946003E-09   E1=200000.00000000003   G12=76903.06876767601   U12=0.3   A1=1E-05
+ 
+TABLE:  "MATERIAL PROPERTIES - CONCRETE DATA"
+   Material=4000Psi   Fc=27.57903155806312   LtWtConc=No   IsUserFr=No   SSCurveOpt=Mander   SSHysType=Concrete   SFc=0.00221914   SCap=0.005   FinalSlope=-0.1   FAngle=0   DAngle=0
+   Material=B35   Fc=19.500000000000004   LtWtConc=No   IsUserFr=No   SSCurveOpt=Simple   SSHysType=Takeda   SFc=0.002   SCap=0.005   FinalSlope=-0.1   FAngle=0   DAngle=0
+ 
+TABLE:  "MATERIAL PROPERTIES - GENERAL"
+   Material=4000Psi   Type=Concrete   SymType=Isotropic   Grade="f'c 4000 psi"   Color=Gray8Dark
+   Material=A416Gr270   Type=Tendon   SymType=Uniaxial   Grade="Grade 270"   Color=Red
+   Material=A615Gr60   Type=Rebar   SymType=Uniaxial   Grade="Grade 60"   Color=Green
+   Material=A992Fy50   Type=Steel   SymType=Isotropic   Grade="Grade 50"   Color=Magenta   GUID=94c55da3-83a3-428b-a855-b0e6bc122813
+   Material=ASTM_A416_Gr270   Type=Tendon   SymType=Isotropic   Grade="Grade 270"   Color=Red   GUID=1344a556-937e-4473-b96c-357e6619be19
+   Material=B35   Type=Concrete   SymType=Isotropic   Grade="f'c 4000 psi"   Color=Green   GUID=1344a556-937e-4473-b96c-357e6619be19
+   Material=CB400-V   Type=Rebar   SymType=Isotropic   Grade="Grade 60"   Color=Cyan   GUID=1344a556-937e-4473-b96c-357e6619be19
+ 
+TABLE:  "MATERIAL PROPERTIES - REBAR DATA"
+   Material=A615Gr60   Fy=413.68547337094685   Fu=620.5282100564202   Fye=455.0540207080415   Fue=682.5810310620623   SSCurveOpt=Simple   SSHysType=Kinematic   SHard=0.01   SCap=0.09   FinalSlope=-0.1
+   Material=CB400-V   Fy=350.00000000000006   Fu=500.00000000000006   Fye=350.00000000000006   Fue=500.00000000000006   SSCurveOpt=Simple   SSHysType=Kinematic   SHard=0.01   SCap=0.09   FinalSlope=-0.1
+ 
+TABLE:  "MATERIAL PROPERTIES - STEEL DATA"
+   Material=A992Fy50   Fy=344.737894475789   Fu=448.15926281852575   Fye=379.2116839233679   Fue=492.9751891003783   SSCurveOpt=Simple   SSHysType=Kinematic   SHard=0.015   SMax=0.11   SRup=0.17   FinalSlope=-0.1
+ 
+TABLE:  "MATERIAL PROPERTIES - TENDON DATA"
+   Material=A416Gr270   Fy=1689.9051587203178   Fu=1861.5846301692607   SSCurveOpt="270 ksi"   SSHysType=Kinematic   FinalSlope=-0.1
+   Material=ASTM_A416_Gr270   Fy=1674.0000000000002   Fu=1860.0000000000002   SSCurveOpt="250 ksi"   SSHysType=Kinematic   FinalSlope=-0.1
+ 
+TABLE:  "MISCELLANEOUS OPTIONS"
+   "Start Page"=No   "Value at Cursor"=Yes   "Frame Info"=Yes   "Bounding Plane"=No   "Architectural Dimensioning"=No   "Moments on Tension Side"=Yes   "Animation Sound"=Yes   "Auto Save"=No   Crosshairs=No   "Model Explorer"=Yes
+ 
+TABLE:  "NULL AREA OBJECT CONNECTIVITY"
+   "Unique Name"=OPEN1   UniquePt1=9   UniquePt2=10   UniquePt3=11   UniquePt4=12   GUID=60e7bb87-6a41-4fa0-b97a-2c0ee829e649
+ 
+TABLE:  "OPTIONS - COLORS - DISPLAY"
+   "Device Type"=Screen   ColorColumns=10507331   ColorBeams=10507331   ColorBraces=10507331   ColorLinks=10507331   ColorSprings=Black   ColorTendons=DarkCyan   ColorSlabPanels=Green   ColorWalls=Red   ColorFloors=Gray4 _
+        ColorNullObjects=Gray8Dark   ColorOpenings=Black   ColorColStripA=Red   ColorColStripB=Blue   ColorMidStripA=Yellow   ColorMidStripB=Cyan   ColorStripEdge=16744703   ColorOtherStripFill=Green   ColorSupportLines=13816320 _
+        ColorDimLines=10461087   ColorText=2105376   ColorGridLines=Gray6   ColorBackground=White   ColorUserMeshEdge=5065984   ColorStlDesign=DarkCyan   ColorCompDesign=Cyan   ColorConcDesign=4227327   ColorNoDesign=4227327 _
+        TransColumns=0.5   TransBeams=0.5   TransBraces=0.5   TransFloors=0.5   TransWalls=0.4   TransLinks=0.5   Darkness=0.3
+   "Device Type"=Printer   ColorColumns=Black   ColorBeams=Black   ColorBraces=Black   ColorLinks=Gray8Dark   ColorSprings=Gray8Dark   ColorTendons=Black   ColorSlabPanels=Green   ColorWalls=Gray4   ColorFloors=Gray4 _
+        ColorNullObjects=Gray4   ColorOpenings=Gray8Dark   ColorColStripA=Black   ColorColStripB=Black   ColorMidStripA=Black   ColorMidStripB=Black   ColorStripEdge=Black   ColorOtherStripFill=Black   ColorSupportLines=Black _
+        ColorDimLines=Gray4   ColorText=Black   ColorGridLines=Gray4   ColorBackground=White   ColorUserMeshEdge=Gray4   ColorStlDesign=Black   ColorCompDesign=Gray4   ColorConcDesign=Gray8Dark   ColorNoDesign=Gray4   TransColumns=0.5 _
+        TransBeams=0.5   TransBraces=0.5   TransFloors=0.5   TransWalls=0.4   TransLinks=0.5   Darkness=0.5
+   "Device Type"="Color Printer"   ColorColumns=Blue   ColorBeams=Blue   ColorBraces=Blue   ColorLinks=10516060   ColorSprings=DarkCyan   ColorTendons=DarkCyan   ColorSlabPanels=Green   ColorWalls=14865869   ColorFloors=Gray4 _
+        ColorNullObjects=Gray8Dark   ColorOpenings=Black   ColorColStripA=DarkCyan   ColorColStripB=DarkCyan   ColorMidStripA=DarkCyan   ColorMidStripB=DarkCyan   ColorStripEdge=DarkCyan   ColorOtherStripFill=DarkCyan _
+        ColorSupportLines=DarkCyan   ColorDimLines=10461087   ColorText=Black   ColorGridLines=Gray8Dark   ColorBackground=White   ColorUserMeshEdge=5065984   ColorStlDesign=DarkCyan   ColorCompDesign=Cyan   ColorConcDesign=4227327 _
+        ColorNoDesign=4227327   TransColumns=0.5   TransBeams=0.5   TransBraces=0.5   TransFloors=0.5   TransWalls=0.4   TransLinks=0.5   Darkness=0.3
+ 
+TABLE:  "OPTIONS - COLORS - OUTPUT"
+   "Device Type"="Screen Classic"   Contour1=13107400   Contour2=6553828   Contour3=Red   Contour4=16639   Contour5=Orange   Contour6=43775   Contour7=54527   Contour8=Yellow   Contour9=65408   Contour10=Green   Contour11=8453888 _
+        Contour12=Cyan   Contour13=16755200   Contour14=16733440   Contour15=Blue   TransContours=0   Ratio1=Cyan   Ratio2=Green   Ratio3=Yellow   Ratio4=Magenta   Ratio5=Red   RatioNotD=Gray4   RatioVal1=0.5   RatioVal2=0.7   RatioVal3=0.9 _
+        RatioVal4=1   HState1=Gray2   HState2=Green   HState3=Yellow   HState4=Cyan   HState5=Blue   HStatus1=Gray2   HStatus2=Green   HStatus3=Cyan   HStatus4=Red   DFillPos=Yellow   DFillNeg=Red   DFillRange=Blue   TransDiag=0.2
+   "Device Type"="Screen GrayScale"   Contour1=Black   Contour2=3158064   Contour3=4210752   Contour4=5263440   Contour5=6316128   Contour6=7368816   Contour7=Gray8Dark   Contour8=Gray7   Contour9=Gray6   Contour10=Gray5   Contour11=Gray4 _
+        Contour12=Gray3   Contour13=Gray2   Contour14=Gray1Light   Contour15=White   TransContours=0   Ratio1=Gray2   Ratio2=Gray4   Ratio3=Gray8Dark   Ratio4=4210752   Ratio5=Black   RatioNotD=Gray4   RatioVal1=0.5   RatioVal2=0.7 _
+        RatioVal3=0.9   RatioVal4=1   HState1=Gray3   HState2=Gray5   HState3=Gray7   HState4=7368816   HState5=5263440   HStatus1=Gray2   HStatus2=Gray4   HStatus3=Gray8Dark   HStatus4=4210752   DFillPos=Gray8Dark   DFillNeg=Gray8Dark _
+        DFillRange=4210752   TransDiag=0.2
+   "Device Type"=Printer   Contour1=Black   Contour2=3158064   Contour3=4210752   Contour4=5263440   Contour5=6316128   Contour6=7368816   Contour7=Gray8Dark   Contour8=Gray7   Contour9=Gray6   Contour10=Gray5   Contour11=Gray4 _
+        Contour12=Gray3   Contour13=Gray2   Contour14=Gray1Light   Contour15=White   TransContours=0   Ratio1=Gray2   Ratio2=Gray4   Ratio3=Gray8Dark   Ratio4=4210752   Ratio5=Black   RatioNotD=Gray4   RatioVal1=0.5   RatioVal2=0.7 _
+        RatioVal3=0.9   RatioVal4=1   HState1=Gray3   HState2=Gray5   HState3=Gray7   HState4=7368816   HState5=5263440   HStatus1=Gray2   HStatus2=Gray4   HStatus3=Gray8Dark   HStatus4=4210752   DFillPos=Gray8Dark   DFillNeg=Gray8Dark _
+        DFillRange=4210752   TransDiag=0.2
+   "Device Type"="Color Printer"   Contour1=13107400   Contour2=6553828   Contour3=Red   Contour4=16639   Contour5=Orange   Contour6=43775   Contour7=54527   Contour8=Yellow   Contour9=65408   Contour10=Green   Contour11=8453888 _
+        Contour12=Cyan   Contour13=16755200   Contour14=16733440   Contour15=Blue   TransContours=0   Ratio1=Cyan   Ratio2=Green   Ratio3=Yellow   Ratio4=Magenta   Ratio5=Red   RatioNotD=Gray4   RatioVal1=0.5   RatioVal2=0.7   RatioVal3=0.9 _
+        RatioVal4=1   HState1=Gray2   HState2=Green   HState3=Yellow   HState4=Cyan   HState5=Blue   HStatus1=Gray2   HStatus2=Green   HStatus3=Cyan   HStatus4=Red   DFillPos=Yellow   DFillNeg=Red   DFillRange=Blue   TransDiag=0.2
+ 
+TABLE:  "POINT OBJECT CONNECTIVITY"
+   UniqueName=5   "Is Auto Point"=No   IsSpecial=No   X=0   Y=0   Z=0   GUID=0573fbaf-ed81-4ea2-b010-d5907b729941
+   UniqueName=6   "Is Auto Point"=No   IsSpecial=No   X=13199.999999999998   Y=0   Z=0   GUID=2a934c14-6d8e-4544-955d-b694069b8da5
+   UniqueName=7   "Is Auto Point"=No   IsSpecial=No   X=13199.999999999998   Y=12400   Z=0   GUID=06a9dc92-7224-4bfe-9758-6c12d68779be
+   UniqueName=8   "Is Auto Point"=No   IsSpecial=No   X=0   Y=12400   Z=0   GUID=d5bcfae6-4730-457e-87b6-145aa94ccd38
+   UniqueName=9   "Is Auto Point"=No   IsSpecial=No   X=5000   Y=5000   Z=0   GUID=56733457-3d61-4670-9bad-f9c67f6ee4db
+   UniqueName=10   "Is Auto Point"=No   IsSpecial=No   X=6000   Y=5000   Z=0   GUID=789861c9-d43f-452a-85a4-9ac58d799300
+   UniqueName=11   "Is Auto Point"=No   IsSpecial=No   X=6000   Y=6000   Z=0   GUID=3326a617-5a79-4be4-a050-b7bfcab02944
+   UniqueName=12   "Is Auto Point"=No   IsSpecial=No   X=5000   Y=6000   Z=0   GUID=477d3e2b-e952-4fb2-a895-7cdaa24b4c71
+   UniqueName=13   "Is Auto Point"=No   IsSpecial=No   X=0   Y=0   Z=-3600   GUID=357cffba-3fa1-42e0-823a-0b4a35f4403f
+   UniqueName=14   "Is Auto Point"=No   IsSpecial=No   X=0   Y=6200   Z=-3600   GUID=57ee7c6b-c646-4413-afb8-73d3a2671012
+   UniqueName=15   "Is Auto Point"=No   IsSpecial=No   X=0   Y=6200   Z=0   GUID=f5b649ec-b91f-4774-8fce-3eba36dcb384
+   UniqueName=16   "Is Auto Point"=No   IsSpecial=No   X=0   Y=12400   Z=-3600   GUID=4b959e2b-3e7c-4af1-813f-6509a9138156
+   UniqueName=17   "Is Auto Point"=No   IsSpecial=No   X=6599.999999999999   Y=0   Z=-3600   GUID=61c951a5-a134-449a-936b-a1e3884e812f
+   UniqueName=18   "Is Auto Point"=No   IsSpecial=No   X=6599.999999999999   Y=0   Z=0   GUID=592093ed-3560-450b-b696-b958effffabc
+   UniqueName=19   "Is Auto Point"=No   IsSpecial=No   X=6599.999999999999   Y=6200   Z=-3600   GUID=9078a18e-1a96-488c-b8b9-6082f6acd187
+   UniqueName=20   "Is Auto Point"=No   IsSpecial=No   X=6599.999999999999   Y=6200   Z=0   GUID=43d86b80-b480-4581-b303-1eb13b7a17ab
+   UniqueName=21   "Is Auto Point"=No   IsSpecial=No   X=6599.999999999999   Y=12400   Z=-3600   GUID=a5a935ec-0eae-4714-911e-b7f25c3e0026
+   UniqueName=22   "Is Auto Point"=No   IsSpecial=No   X=6599.999999999999   Y=12400   Z=0   GUID=c4ec1243-8b45-4dd0-93b7-9a39762b35d2
+   UniqueName=23   "Is Auto Point"=No   IsSpecial=No   X=13199.999999999998   Y=0   Z=-3600   GUID=9affce49-f962-4cd4-b21d-f7d8d1bb158b
+   UniqueName=24   "Is Auto Point"=No   IsSpecial=No   X=13199.999999999998   Y=6200   Z=-3600   GUID=691f2481-e334-4c4f-bdfb-ba23ee9718fb
+   UniqueName=25   "Is Auto Point"=No   IsSpecial=No   X=13199.999999999998   Y=6200   Z=0   GUID=4fd376b9-1f2d-4aac-9fc2-3d0be6179309
+   UniqueName=26   "Is Auto Point"=No   IsSpecial=No   X=13199.999999999998   Y=12400   Z=-3600   GUID=75af5baa-f26f-4e91-813a-90cf2c4be099
+   UniqueName=27   "Is Auto Point"=No   IsSpecial=Yes   X=0   Y=3100   Z=0   GUID=255eb021-f88d-4f11-8bc1-be0d355ffbb5
+   UniqueName=28   "Is Auto Point"=No   IsSpecial=Yes   X=13199.999999999998   Y=3100   Z=0   GUID=d2da49bc-3cf8-446c-a5e4-f8a0a79b0384
+ 
+TABLE:  "PREFERENCES - GRAPHICS"
+   MaxFontSize=8   MinFontSize=3   MinSLineThick=1   MinPLineThick=4   AntiAliasing?=Yes   ConstantLineThick?=Yes   ShadingWithinElement?=No   AutoZoomStep=10   ShrinkFactor=70
+ 
+TABLE:  "PREFERENCES - TOLERANCE"
+   MergeTol=1   MaxInclVertCol=1   MaxInclHorzBmFlr=20
+ 
+TABLE:  "PROGRAM CONTROL"
+   ProgramName=SAFE   Version=23.1.1   CurrUnits="N, mm, C"   CompBmCode="AISC 360-16"   ConcFrmCode="SP 63.13330.2012"   ConcSlbCode="SP 63.13330.2012"
+ 
+TABLE:  "PROJECT INFORMATION"
+   "Revision Number"=0
+ 
+TABLE:  "REINFORCING BAR SIZES"
+   Name=6   Diameter=6   Area=28.299999237060547
+   Name=8   Diameter=8   Area=50.29999923706055
+   Name=10   Diameter=10   Area=78.5
+   Name=12   Diameter=12   Area=113.0999984741211
+   Name=14   Diameter=14   Area=153.89999389648438
+   Name=16   Diameter=16   Area=201.10000610351562
+   Name=18   Diameter=18   Area=254.5
+   Name=20   Diameter=20   Area=314.20001220703125
+   Name=22   Diameter=22   Area=380.1000061035156
+   Name=25   Diameter=25   Area=490.8999938964844
+   Name=26   Diameter=26   Area=530.9000244140625
+   Name=28   Diameter=28   Area=615.7999877929688
+   Name=32   Diameter=32   Area=804.2000122070312
+   Name=36   Diameter=36   Area=1017.9000244140625
+   Name=40   Diameter=40   Area=1256.5999755859375
+   Name=50   Diameter=50   Area=1963.5
+ 
+TABLE:  "SLAB PROPERTY DEFINITIONS"
+   Name=Plank1   "Modeling Type"=Membrane   "Property Type"=Slab   Material=4000Psi   "Slab Thickness"=200   "One Way Load Distribution?"=Yes   "Notional Size Type"=Auto   "Notional Auto Factor"=1   "f11 Modifier"=1   "f22 Modifier"=1 _
+        "f12 Modifier"=1   "m11 Modifier"=1   "m22 Modifier"=1   "m12 Modifier"=1   "v13 Modifier"=1   "v23 Modifier"=1   "Mass Modifier"=1   "Weight Modifier"=1   Color=Gray8Dark   GUID=32908108-3d47-4bd3-a162-d1ec0726353d   Orthotropic?=No
+   Name=S200   "Modeling Type"=Shell-Thin   "Property Type"=Slab   Material=B35   "Slab Thickness"=200   "Notional Size Type"=Auto   "Notional Auto Factor"=1   "f11 Modifier"=1   "f22 Modifier"=1   "f12 Modifier"=1   "m11 Modifier"=1 _
+        "m22 Modifier"=1   "m12 Modifier"=1   "v13 Modifier"=1   "v23 Modifier"=1   "Mass Modifier"=1   "Weight Modifier"=1   Color=Blue   GUID=32226f01-acf4-4d64-ae2a-eaf4f722ebe1   Orthotropic?=No
+   Name=Slab1   "Modeling Type"=Shell-Thin   "Property Type"=Slab   Material=4000Psi   "Slab Thickness"=200   "Notional Size Type"=Auto   "Notional Auto Factor"=1   "f11 Modifier"=1   "f22 Modifier"=1   "f12 Modifier"=1   "m11 Modifier"=1 _
+        "m22 Modifier"=1   "m12 Modifier"=1   "v13 Modifier"=1   "v23 Modifier"=1   "Mass Modifier"=1   "Weight Modifier"=1   Color=Red   GUID=99866c36-1403-4b60-9334-3a150296f8cd   Orthotropic?=No
+ 
+TABLE:  "SPRING PROPERTY DEFINITIONS - POINT SPRINGS"
+   Name=PILE_K   "Stiffness UX"=5000.000000000001   "Stiffness UY"=5000.000000000001   "Stiffness UZ"=50000.000000000015   "Stiffness RX"=0   "Stiffness RY"=0   "Stiffness RZ"=0   "Nonlinearity Specification"=Quick _
+        "Nonlinear Option"="None (Linear)"   Color=-1   GUID=7e3fd830-1a98-42c3-99cb-eacf4cee00cd
+ 
+TABLE:  "STRIP OBJECT CONNECTIVITY"
+   Name=CSA1   "Strip Start Point"=15   "Segment End Point"=25   "Start Width Left"=1500   "Start Width Right"=1500   "End Width Left"=1500   "End Width Right"=1500   "Auto Widen"=No   Layer=A
+   Name=CSB1   "Strip Start Point"=18   "Segment End Point"=22   "Start Width Left"=1500   "Start Width Right"=1500   "End Width Left"=1500   "End Width Right"=1500   "Auto Widen"=No   Layer=B
+ 
+TABLE:  "TENDON - TOTAL ELONGATION"
+   Name=TD1   "Transfer Load Pattern"=PT_Init   "Jacking Location"="Both Ends"   "Force - End I"=511266.0000000001   "Force - End J"=511266.0000000001   "Elongation - End I"=0   "Elongation - End J"=0
+   Name=TD2   "Transfer Load Pattern"=PT_Init   "Jacking Location"="Both Ends"   "Force - End I"=511266.0000000001   "Force - End J"=511266.0000000001   "Elongation - End I"=0   "Elongation - End J"=0
+ 
+TABLE:  "TENDON ASSIGNMENTS - PROPERTIES"
+   Name=TD1   "Tendon Property"=T_12.7   "Number Strands"=4   "Bonding Options"=Bonded
+   Name=TD2   "Tendon Property"=T_12.7   "Number Strands"=4   "Bonding Options"=Bonded
+ 
+TABLE:  "TENDON LOAD ASSIGNMENTS - JACKING STRESS"
+   Name=TD1   "Transfer Load Pattern"=PT_Init   "Final Load Pattern"=PT_Final   "Jacking Stress"=1395.0000000000002   "Jacking Location"="Both Ends"
+   Name=TD2   "Transfer Load Pattern"=PT_Init   "Final Load Pattern"=PT_Final   "Jacking Stress"=1395.0000000000002   "Jacking Location"="Both Ends"
+ 
+TABLE:  "TENDON LOAD ASSIGNMENTS - LOSS OPTIONS"
+   Name=TD1   "Loss Method"=Fixed   "Stressing Loss Fixed"=100.00000000000001   "Long Term Loss Fixed"=150.00000000000003
+   Name=TD2   "Loss Method"=Fixed   "Stressing Loss Fixed"=100.00000000000001   "Long Term Loss Fixed"=150.00000000000003
+ 
+TABLE:  "TENDON OBJECT CONNECTIVITY"
+   Name=TD1   "Number Points"=2   "Point Name"=27   "Horizontal Segment Number"=1   "Horizontal Curve Type"=Straight   "Number Control Points"=2   "Curve Point Number"=1   "Global X"=0   "Global Y"=0   "Number Vertical Spans"=1 _
+        "Datum Offset"=-0   "First Support Type"=Column   "Span Number"=1   "End Support Type"=User   "Span Profile"="Reverse Parabola"   RD=0   A=0   B=0   C=0   ZL=0   ZC=0   ZR=0   Layer=A   MinCurvatureRadius=1000
+   Name=TD1   "Point Name"=28   "Horizontal Segment Number"=1   "Curve Point Number"=2   "Global X"=0   "Global Y"=0
+   Name=TD2   "Number Points"=2   "Point Name"=18   "Horizontal Segment Number"=1   "Horizontal Curve Type"=Straight   "Number Control Points"=2   "Curve Point Number"=1   "Global X"=0   "Global Y"=0   "Number Vertical Spans"=1 _
+        "Datum Offset"=-0   "First Support Type"=Column   "Span Number"=1   "End Support Type"=User   "Span Profile"="Reverse Parabola"   RD=0   A=0   B=0   C=0   ZL=0   ZC=0   ZR=0   Layer=B   MinCurvatureRadius=1000
+   Name=TD2   "Point Name"=22   "Horizontal Segment Number"=1   "Curve Point Number"=2   "Global X"=0   "Global Y"=0
+ 
+TABLE:  "TENDON SECTION PROPERTIES"
+   Name=T_12.7   Material=ASTM_A416_Gr270   StrandArea=98.7   Color=Yellow   GUID=be7ca08d-3595-436c-8db1-69913039bb8b
+   Name=Tendon1   Material=A416Gr270   StrandArea=98.70948   Color=Green   GUID=1a022eb0-3eba-46ff-86f0-02a17be3aebd
+ 
+TABLE:  "WALL PROPERTY DEFINITIONS - SPECIFIED"
+   Name=Wall1   "Modeling Type"=Shell-Thin   Material=4000Psi   "Wall Thickness"=250   "Include Auto Rigid Zone?"=No   "Notional Size Type"=Auto   "Notional Auto Factor"=1   "f11 Modifier"=1   "f22 Modifier"=1   "f12 Modifier"=1 _
+        "m11 Modifier"=1   "m22 Modifier"=1   "m12 Modifier"=1   "v13 Modifier"=1   "v23 Modifier"=1   "Mass Modifier"=1   "Weight Modifier"=1   Color=Yellow   GUID=1be8fee0-c0ac-49d3-9696-aa56f32a90c3
+ 
+END TABLE DATA

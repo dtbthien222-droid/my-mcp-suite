@@ -1,0 +1,3 @@
+[console_scripts]
+docx-mcp = docx_mcp.cli:main
+docx-mcp-server = docx_mcp.cli:main

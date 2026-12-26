@@ -1,0 +1,93 @@
+{
+  "EC2_SI": {
+    "concrete_grade": "B30",
+    "units": "SI (mm, kN, MPa)",
+    "material_mpa": {
+      "fck": 22.0,
+      "fc_prime": 25.0,
+      "ecm": 32500.0,
+      "fctm": 2.5
+    },
+    "stress_limits": {
+      "design_code": "Eurocode 2 (EN 1992-1-1) / TCVN 5574:2018 SI",
+      "transfer_compression_limit_mpa": 9.9,
+      "transfer_tension_limit_mpa": 2.5,
+      "service_quasi_perm_compression_mpa": 9.9,
+      "service_characteristic_compression_mpa": 13.2,
+      "service_tension_limit_fctm_mpa": 2.5
+    },
+    "pt_guidelines": {
+      "precompression_min_mpa": 0.9,
+      "precompression_max_mpa": 3.5,
+      "balanced_load_ratio_percent": "60% - 80% DL",
+      "tendon_fpk_mpa": 1860.0,
+      "jacking_stress_ratio": 0.75,
+      "deflection_limits": {
+        "total_quasi_perm": "L/250",
+        "live_load": "L/360",
+        "after_partitions": "L/480"
+      }
+    }
+  },
+  "ACI_SI": {
+    "concrete_grade": "B30",
+    "units": "SI (mm, kN, MPa)",
+    "material_mpa": {
+      "fck": 22.0,
+      "fc_prime": 25.0,
+      "ecm": 32500.0,
+      "fctm": 2.5
+    },
+    "stress_limits": {
+      "design_code": "ACI 318-14 / 318-19 (SI)",
+      "transfer_compression_limit_mpa": 9.9,
+      "transfer_tension_limit_mpa": 1.02,
+      "service_sustained_compression_mpa": 11.25,
+      "service_total_compression_mpa": 15.0,
+      "service_tension_uncracked_mpa": 2.5,
+      "service_tension_transition_mpa": 5.0
+    },
+    "pt_guidelines": {
+      "precompression_min_mpa": 0.9,
+      "precompression_max_mpa": 3.5,
+      "balanced_load_ratio_percent": "60% - 80% DL",
+      "tendon_fpk_mpa": 1860.0,
+      "jacking_stress_ratio": 0.75,
+      "deflection_limits": {
+        "total_quasi_perm": "L/250",
+        "live_load": "L/360",
+        "after_partitions": "L/480"
+      }
+    }
+  },
+  "TCVN_SI": {
+    "concrete_grade": "B30",
+    "units": "SI (mm, kN, MPa)",
+    "material_mpa": {
+      "fck": 22.0,
+      "fc_prime": 25.0,
+      "ecm": 32500.0,
+      "fctm": 2.5
+    },
+    "stress_limits": {
+      "design_code": "Eurocode 2 (EN 1992-1-1) / TCVN 5574:2018 SI",
+      "transfer_compression_limit_mpa": 9.9,
+      "transfer_tension_limit_mpa": 2.5,
+      "service_quasi_perm_compression_mpa": 9.9,
+      "service_characteristic_compression_mpa": 13.2,
+      "service_tension_limit_fctm_mpa": 2.5
+    },
+    "pt_guidelines": {
+      "precompression_min_mpa": 0.9,
+      "precompression_max_mpa": 3.5,
+      "balanced_load_ratio_percent": "60% - 80% DL",
+      "tendon_fpk_mpa": 1860.0,
+      "jacking_stress_ratio": 0.75,
+      "deflection_limits": {
+        "total_quasi_perm": "L/250",
+        "live_load": "L/360",
+        "after_partitions": "L/480"
+      }
+    }
+  }
+}

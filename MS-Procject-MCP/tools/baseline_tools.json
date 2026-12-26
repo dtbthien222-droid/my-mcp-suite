@@ -1,0 +1,1641 @@
+[
+ {
+  "inputSchema": {
+   "properties": {
+    "lag_days": {
+     "default": 0,
+     "type": "integer"
+    },
+    "link_type": {
+     "default": "FS",
+     "type": "string"
+    },
+    "predecessor_unique_id": {
+     "type": "integer"
+    },
+    "successor_unique_id": {
+     "type": "integer"
+    }
+   },
+   "required": [
+    "successor_unique_id",
+    "predecessor_unique_id"
+   ],
+   "type": "object"
+  },
+  "name": "add_predecessor"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "day_of_week": {
+     "default": 2,
+     "type": "integer"
+    },
+    "duration_days": {
+     "default": 1,
+     "type": "number"
+    },
+    "end_date": {
+     "default": "",
+     "type": "string"
+    },
+    "name": {
+     "type": "string"
+    },
+    "recurrence_type": {
+     "default": "weekly",
+     "type": "string"
+    },
+    "start_date": {
+     "default": "",
+     "type": "string"
+    }
+   },
+   "required": [
+    "name"
+   ],
+   "type": "object"
+  },
+  "name": "add_recurring_task"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "cost_per_use": {
+     "default": 0.0,
+     "type": "number"
+    },
+    "max_units": {
+     "default": 1.0,
+     "type": "number"
+    },
+    "name": {
+     "type": "string"
+    },
+    "standard_rate": {
+     "default": "",
+     "type": "string"
+    },
+    "type": {
+     "default": 0,
+     "type": "integer"
+    }
+   },
+   "required": [
+    "name"
+   ],
+   "type": "object"
+  },
+  "name": "add_resource"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "after_unique_id": {
+     "default": 0,
+     "type": "integer"
+    },
+    "duration_days": {
+     "default": 1,
+     "type": "integer"
+    },
+    "finish": {
+     "default": "",
+     "type": "string"
+    },
+    "milestone": {
+     "default": false,
+     "type": "boolean"
+    },
+    "name": {
+     "type": "string"
+    },
+    "notes": {
+     "default": "",
+     "type": "string"
+    },
+    "outline_level": {
+     "default": 1,
+     "type": "integer"
+    },
+    "rag": {
+     "default": "",
+     "type": "string"
+    },
+    "resource": {
+     "default": "",
+     "type": "string"
+    },
+    "start": {
+     "default": "",
+     "type": "string"
+    }
+   },
+   "required": [
+    "name"
+   ],
+   "type": "object"
+  },
+  "name": "add_task"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "filter_name": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "filter_name"
+   ],
+   "type": "object"
+  },
+  "name": "apply_filter"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "resource_name": {
+     "type": "string"
+    },
+    "task_unique_id": {
+     "type": "integer"
+    },
+    "units": {
+     "default": 1.0,
+     "type": "number"
+    }
+   },
+   "required": [
+    "task_unique_id",
+    "resource_name"
+   ],
+   "type": "object"
+  },
+  "name": "assign_resource"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "links_json": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "links_json"
+   ],
+   "type": "object"
+  },
+  "name": "bulk_add_predecessors"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "tasks_json": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "tasks_json"
+   ],
+   "type": "object"
+  },
+  "name": "bulk_add_tasks"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "assignments_json": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "assignments_json"
+   ],
+   "type": "object"
+  },
+  "name": "bulk_assign_resources"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "deadlines_json": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "deadlines_json"
+   ],
+   "type": "object"
+  },
+  "name": "bulk_set_deadlines"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "updates_json": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "updates_json"
+   ],
+   "type": "object"
+  },
+  "name": "bulk_set_task_mode"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "updates": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "updates"
+   ],
+   "type": "object"
+  },
+  "name": "bulk_update_rag"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "updates_json": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "updates_json"
+   ],
+   "type": "object"
+  },
+  "name": "bulk_update_tasks"
+ },
+ {
+  "inputSchema": {
+   "properties": {},
+   "type": "object"
+  },
+  "name": "calculate_project"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "all_tasks": {
+     "default": true,
+     "type": "boolean"
+    },
+    "baseline_number": {
+     "default": 0,
+     "type": "integer"
+    }
+   },
+   "type": "object"
+  },
+  "name": "clear_baseline"
+ },
+ {
+  "inputSchema": {
+   "properties": {},
+   "type": "object"
+  },
+  "name": "clear_estimated_flags"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "save": {
+     "default": false,
+     "type": "boolean"
+    }
+   },
+   "type": "object"
+  },
+  "name": "close_project"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "baseline_a": {
+     "default": 0,
+     "type": "integer"
+    },
+    "baseline_b": {
+     "default": -1,
+     "type": "integer"
+    }
+   },
+   "type": "object"
+  },
+  "name": "compare_baselines"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "copies": {
+     "default": 1,
+     "type": "integer"
+    },
+    "source_unique_id": {
+     "type": "integer"
+    }
+   },
+   "required": [
+    "source_unique_id"
+   ],
+   "type": "object"
+  },
+  "name": "copy_task_structure"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "copy_from": {
+     "default": "Standard",
+     "type": "string"
+    },
+    "name": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "name"
+   ],
+   "type": "object"
+  },
+  "name": "create_calendar"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "link_type": {
+     "default": "FS",
+     "type": "string"
+    },
+    "source_project": {
+     "type": "string"
+    },
+    "source_unique_id": {
+     "type": "integer"
+    },
+    "target_project": {
+     "type": "string"
+    },
+    "target_unique_id": {
+     "type": "integer"
+    }
+   },
+   "required": [
+    "source_project",
+    "source_unique_id",
+    "target_project",
+    "target_unique_id"
+   ],
+   "type": "object"
+  },
+  "name": "cross_project_link"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "calendar_name": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "calendar_name"
+   ],
+   "type": "object"
+  },
+  "name": "delete_calendar"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "calendar_name": {
+     "type": "string"
+    },
+    "exception_name": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "calendar_name",
+    "exception_name"
+   ],
+   "type": "object"
+  },
+  "name": "delete_calendar_exception"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "resource_name": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "resource_name"
+   ],
+   "type": "object"
+  },
+  "name": "delete_resource"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "unique_id": {
+     "type": "integer"
+    }
+   },
+   "required": [
+    "unique_id"
+   ],
+   "type": "object"
+  },
+  "name": "delete_task"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "updates_json": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "updates_json"
+   ],
+   "type": "object"
+  },
+  "name": "dry_run_bulk_update"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "columns_json": {
+     "default": "",
+     "type": "string"
+    },
+    "filters_json": {
+     "default": "",
+     "type": "string"
+    },
+    "output_path": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "output_path"
+   ],
+   "type": "object"
+  },
+  "name": "export_csv"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "output_path": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "output_path"
+   ],
+   "type": "object"
+  },
+  "name": "export_xml"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "filters_json": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "filters_json"
+   ],
+   "type": "object"
+  },
+  "name": "filter_tasks"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "min_days": {
+     "default": 5,
+     "type": "integer"
+    }
+   },
+   "type": "object"
+  },
+  "name": "find_available_slack"
+ },
+ {
+  "inputSchema": {
+   "properties": {},
+   "type": "object"
+  },
+  "name": "get_actual_work"
+ },
+ {
+  "inputSchema": {
+   "properties": {},
+   "type": "object"
+  },
+  "name": "get_calendars"
+ },
+ {
+  "inputSchema": {
+   "properties": {},
+   "type": "object"
+  },
+  "name": "get_constraints"
+ },
+ {
+  "inputSchema": {
+   "properties": {},
+   "type": "object"
+  },
+  "name": "get_cost_summary"
+ },
+ {
+  "inputSchema": {
+   "properties": {},
+   "type": "object"
+  },
+  "name": "get_critical_path"
+ },
+ {
+  "inputSchema": {
+   "properties": {},
+   "type": "object"
+  },
+  "name": "get_critical_path_sequence"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "end_date": {
+     "type": "string"
+    },
+    "include_milestones": {
+     "default": true,
+     "type": "boolean"
+    },
+    "include_non_critical_milestones": {
+     "default": false,
+     "type": "boolean"
+    },
+    "start_date": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "start_date",
+    "end_date"
+   ],
+   "type": "object"
+  },
+  "name": "get_critical_tasks_for_period"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "field_name": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "field_name"
+   ],
+   "type": "object"
+  },
+  "name": "get_custom_field_values"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "direction": {
+     "default": "successors",
+     "type": "string"
+    },
+    "max_depth": {
+     "default": 50,
+     "type": "integer"
+    },
+    "unique_id": {
+     "type": "integer"
+    }
+   },
+   "required": [
+    "unique_id"
+   ],
+   "type": "object"
+  },
+  "name": "get_dependency_chain"
+ },
+ {
+  "inputSchema": {
+   "properties": {},
+   "type": "object"
+  },
+  "name": "get_earned_value"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "days_ahead": {
+     "default": 30,
+     "type": "integer"
+    },
+    "upcoming_count": {
+     "default": 10,
+     "type": "integer"
+    }
+   },
+   "type": "object"
+  },
+  "name": "get_milestone_report"
+ },
+ {
+  "inputSchema": {
+   "properties": {},
+   "type": "object"
+  },
+  "name": "get_overdue_tasks"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "max_level": {
+     "default": 2,
+     "type": "integer"
+    }
+   },
+   "type": "object"
+  },
+  "name": "get_progress_by_wbs"
+ },
+ {
+  "inputSchema": {
+   "properties": {},
+   "type": "object"
+  },
+  "name": "get_progress_summary"
+ },
+ {
+  "inputSchema": {
+   "properties": {},
+   "type": "object"
+  },
+  "name": "get_project_info"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "end_date": {
+     "type": "string"
+    },
+    "resource_name": {
+     "type": "string"
+    },
+    "start_date": {
+     "type": "string"
+    },
+    "timescale": {
+     "default": "weekly",
+     "type": "string"
+    }
+   },
+   "required": [
+    "resource_name",
+    "start_date",
+    "end_date"
+   ],
+   "type": "object"
+  },
+  "name": "get_resource_availability"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "resource_name": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "resource_name"
+   ],
+   "type": "object"
+  },
+  "name": "get_resource_rate_tables"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "end_date": {
+     "default": "",
+     "type": "string"
+    },
+    "resource_name": {
+     "type": "string"
+    },
+    "start_date": {
+     "default": "",
+     "type": "string"
+    }
+   },
+   "required": [
+    "resource_name"
+   ],
+   "type": "object"
+  },
+  "name": "get_resource_workload"
+ },
+ {
+  "inputSchema": {
+   "properties": {},
+   "type": "object"
+  },
+  "name": "get_resources"
+ },
+ {
+  "inputSchema": {
+   "properties": {},
+   "type": "object"
+  },
+  "name": "get_schedule_analysis"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "unique_id": {
+     "type": "integer"
+    }
+   },
+   "required": [
+    "unique_id"
+   ],
+   "type": "object"
+  },
+  "name": "get_task"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "unique_id": {
+     "type": "integer"
+    }
+   },
+   "required": [
+    "unique_id"
+   ],
+   "type": "object"
+  },
+  "name": "get_task_dependencies"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "include_summary": {
+     "default": false,
+     "type": "boolean"
+    },
+    "keyword": {
+     "default": "",
+     "type": "string"
+    },
+    "outline_level": {
+     "default": 0,
+     "type": "integer"
+    }
+   },
+   "type": "object"
+  },
+  "name": "get_tasks"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "rag": {
+     "default": "Red",
+     "type": "string"
+    }
+   },
+   "type": "object"
+  },
+  "name": "get_tasks_by_rag"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "resource_name": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "resource_name"
+   ],
+   "type": "object"
+  },
+  "name": "get_tasks_by_resource"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "data_type": {
+     "default": "work",
+     "type": "string"
+    },
+    "end_date": {
+     "type": "string"
+    },
+    "start_date": {
+     "type": "string"
+    },
+    "timescale": {
+     "default": "weekly",
+     "type": "string"
+    },
+    "unique_id": {
+     "type": "integer"
+    }
+   },
+   "required": [
+    "unique_id",
+    "start_date",
+    "end_date"
+   ],
+   "type": "object"
+  },
+  "name": "get_timephased_data"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "baseline": {
+     "default": 0,
+     "type": "integer"
+    }
+   },
+   "type": "object"
+  },
+  "name": "get_variance_report"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "max_level": {
+     "default": 3,
+     "type": "integer"
+    }
+   },
+   "type": "object"
+  },
+  "name": "get_wbs_structure"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "field": {
+     "type": "string"
+    },
+    "include_tasks": {
+     "default": false,
+     "type": "boolean"
+    }
+   },
+   "required": [
+    "field"
+   ],
+   "type": "object"
+  },
+  "name": "group_tasks_by"
+ },
+ {
+  "inputSchema": {
+   "properties": {},
+   "type": "object"
+  },
+  "name": "health_check"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "file_path": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "file_path"
+   ],
+   "type": "object"
+  },
+  "name": "import_xml"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "direction": {
+     "default": "indent",
+     "type": "string"
+    },
+    "unique_id": {
+     "type": "integer"
+    }
+   },
+   "required": [
+    "unique_id"
+   ],
+   "type": "object"
+  },
+  "name": "indent_task"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "after_unique_id": {
+     "default": 0,
+     "type": "integer"
+    },
+    "file_path": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "file_path"
+   ],
+   "type": "object"
+  },
+  "name": "insert_subproject"
+ },
+ {
+  "inputSchema": {
+   "properties": {},
+   "type": "object"
+  },
+  "name": "level_resources"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "calendar_name": {
+     "default": "",
+     "type": "string"
+    }
+   },
+   "type": "object"
+  },
+  "name": "list_calendar_exceptions"
+ },
+ {
+  "inputSchema": {
+   "properties": {},
+   "type": "object"
+  },
+  "name": "list_projects"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "after_unique_id": {
+     "type": "integer"
+    },
+    "unique_id": {
+     "type": "integer"
+    }
+   },
+   "required": [
+    "unique_id",
+    "after_unique_id"
+   ],
+   "type": "object"
+  },
+  "name": "move_task"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "start": {
+     "default": "",
+     "type": "string"
+    }
+   },
+   "type": "object"
+  },
+  "name": "new_project"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "file_path": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "file_path"
+   ],
+   "type": "object"
+  },
+  "name": "open_project"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "predecessor_unique_id": {
+     "type": "integer"
+    },
+    "successor_unique_id": {
+     "type": "integer"
+    }
+   },
+   "required": [
+    "successor_unique_id",
+    "predecessor_unique_id"
+   ],
+   "type": "object"
+  },
+  "name": "remove_predecessor"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "resource_name": {
+     "type": "string"
+    },
+    "task_unique_id": {
+     "type": "integer"
+    }
+   },
+   "required": [
+    "task_unique_id",
+    "resource_name"
+   ],
+   "type": "object"
+  },
+  "name": "remove_resource_assignment"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "fields_json": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "fields_json"
+   ],
+   "type": "object"
+  },
+  "name": "rename_custom_fields"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "reschedule_from": {
+     "default": "",
+     "type": "string"
+    }
+   },
+   "type": "object"
+  },
+  "name": "reschedule_incomplete_work"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "all_tasks": {
+     "default": true,
+     "type": "boolean"
+    },
+    "baseline_number": {
+     "default": 0,
+     "type": "integer"
+    }
+   },
+   "type": "object"
+  },
+  "name": "save_baseline"
+ },
+ {
+  "inputSchema": {
+   "properties": {},
+   "type": "object"
+  },
+  "name": "save_project"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "file_path": {
+     "type": "string"
+    },
+    "format": {
+     "default": "mpp",
+     "type": "string"
+    }
+   },
+   "required": [
+    "file_path"
+   ],
+   "type": "object"
+  },
+  "name": "save_project_as"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "include_summary": {
+     "default": false,
+     "type": "boolean"
+    },
+    "query": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "query"
+   ],
+   "type": "object"
+  },
+  "name": "search_tasks"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "calendar_name": {
+     "type": "string"
+    },
+    "finish": {
+     "type": "string"
+    },
+    "name": {
+     "type": "string"
+    },
+    "start": {
+     "type": "string"
+    },
+    "working": {
+     "default": false,
+     "type": "boolean"
+    }
+   },
+   "required": [
+    "calendar_name",
+    "name",
+    "start",
+    "finish"
+   ],
+   "type": "object"
+  },
+  "name": "set_calendar_exception"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "constraint_date": {
+     "default": "",
+     "type": "string"
+    },
+    "constraint_type": {
+     "default": "SNET",
+     "type": "string"
+    },
+    "unique_id": {
+     "type": "integer"
+    }
+   },
+   "required": [
+    "unique_id"
+   ],
+   "type": "object"
+  },
+  "name": "set_constraint"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "deadline_date": {
+     "type": "string"
+    },
+    "unique_id": {
+     "type": "integer"
+    }
+   },
+   "required": [
+    "unique_id",
+    "deadline_date"
+   ],
+   "type": "object"
+  },
+  "name": "set_deadline"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "calendar_name": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "calendar_name"
+   ],
+   "type": "object"
+  },
+  "name": "set_project_calendar"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "properties_json": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "properties_json"
+   ],
+   "type": "object"
+  },
+  "name": "set_project_properties"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "calendar_name": {
+     "type": "string"
+    },
+    "resource_name": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "resource_name",
+    "calendar_name"
+   ],
+   "type": "object"
+  },
+  "name": "set_resource_calendar"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "cost_per_use": {
+     "default": -1,
+     "type": "number"
+    },
+    "effective_date": {
+     "default": "",
+     "type": "string"
+    },
+    "overtime_rate": {
+     "default": "",
+     "type": "string"
+    },
+    "resource_name": {
+     "type": "string"
+    },
+    "standard_rate": {
+     "default": "",
+     "type": "string"
+    },
+    "table": {
+     "default": "A",
+     "type": "string"
+    }
+   },
+   "required": [
+    "resource_name"
+   ],
+   "type": "object"
+  },
+  "name": "set_resource_rate_table"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "active": {
+     "default": true,
+     "type": "boolean"
+    },
+    "unique_id": {
+     "type": "integer"
+    }
+   },
+   "required": [
+    "unique_id"
+   ],
+   "type": "object"
+  },
+  "name": "set_task_active"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "calendar_name": {
+     "type": "string"
+    },
+    "unique_id": {
+     "type": "integer"
+    }
+   },
+   "required": [
+    "unique_id",
+    "calendar_name"
+   ],
+   "type": "object"
+  },
+  "name": "set_task_calendar"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "sub_address": {
+     "default": "",
+     "type": "string"
+    },
+    "text": {
+     "default": "",
+     "type": "string"
+    },
+    "unique_id": {
+     "type": "integer"
+    },
+    "url": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "unique_id",
+    "url"
+   ],
+   "type": "object"
+  },
+  "name": "set_task_hyperlink"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "manual": {
+     "default": true,
+     "type": "boolean"
+    },
+    "unique_id": {
+     "type": "integer"
+    }
+   },
+   "required": [
+    "unique_id"
+   ],
+   "type": "object"
+  },
+  "name": "set_task_mode"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "calendar_name": {
+     "type": "string"
+    },
+    "day": {
+     "type": "integer"
+    },
+    "shifts_json": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "calendar_name",
+    "day",
+    "shifts_json"
+   ],
+   "type": "object"
+  },
+  "name": "set_working_hours"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "path_a": {
+     "type": "string"
+    },
+    "path_b": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "path_a",
+    "path_b"
+   ],
+   "type": "object"
+  },
+  "name": "snapshot_diff"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "include_resources": {
+     "default": true,
+     "type": "boolean"
+    },
+    "output_path": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "output_path"
+   ],
+   "type": "object"
+  },
+  "name": "snapshot_to_json"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "name_or_index": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "name_or_index"
+   ],
+   "type": "object"
+  },
+  "name": "switch_project"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "count": {
+     "default": 1,
+     "type": "integer"
+    }
+   },
+   "type": "object"
+  },
+  "name": "undo_last"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "fields_json": {
+     "type": "string"
+    },
+    "unique_id": {
+     "type": "integer"
+    }
+   },
+   "required": [
+    "unique_id",
+    "fields_json"
+   ],
+   "type": "object"
+  },
+  "name": "update_custom_fields"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "complete_through": {
+     "type": "string"
+    },
+    "set_0_or_100": {
+     "default": false,
+     "type": "boolean"
+    }
+   },
+   "required": [
+    "complete_through"
+   ],
+   "type": "object"
+  },
+  "name": "update_project"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "cost_per_use": {
+     "default": -1,
+     "type": "number"
+    },
+    "max_units": {
+     "default": -1,
+     "type": "number"
+    },
+    "new_name": {
+     "default": "",
+     "type": "string"
+    },
+    "resource_name": {
+     "type": "string"
+    },
+    "standard_rate": {
+     "default": "",
+     "type": "string"
+    }
+   },
+   "required": [
+    "resource_name"
+   ],
+   "type": "object"
+  },
+  "name": "update_resource"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "duration_days": {
+     "default": -1,
+     "type": "integer"
+    },
+    "finish": {
+     "default": "",
+     "type": "string"
+    },
+    "flag1": {
+     "default": null,
+     "type": "boolean"
+    },
+    "flag2": {
+     "default": null,
+     "type": "boolean"
+    },
+    "manual": {
+     "default": null,
+     "type": "boolean"
+    },
+    "name": {
+     "default": "",
+     "type": "string"
+    },
+    "notes": {
+     "default": "",
+     "type": "string"
+    },
+    "percent_complete": {
+     "default": -1,
+     "type": "integer"
+    },
+    "priority": {
+     "default": -1,
+     "type": "integer"
+    },
+    "rag": {
+     "default": "",
+     "type": "string"
+    },
+    "start": {
+     "default": "",
+     "type": "string"
+    },
+    "task_type": {
+     "default": "",
+     "type": "string"
+    },
+    "text2": {
+     "default": "",
+     "type": "string"
+    },
+    "text3": {
+     "default": "",
+     "type": "string"
+    },
+    "unique_id": {
+     "type": "integer"
+    }
+   },
+   "required": [
+    "unique_id"
+   ],
+   "type": "object"
+  },
+  "name": "update_task"
+ },
+ {
+  "inputSchema": {
+   "properties": {},
+   "type": "object"
+  },
+  "name": "validate_schedule"
+ },
+ {
+  "inputSchema": {
+   "properties": {
+    "delay_days": {
+     "default": 5,
+     "type": "integer"
+    },
+    "unique_id": {
+     "type": "integer"
+    }
+   },
+   "required": [
+    "unique_id"
+   ],
+   "type": "object"
+  },
+  "name": "what_if_delay"
+ }
+]

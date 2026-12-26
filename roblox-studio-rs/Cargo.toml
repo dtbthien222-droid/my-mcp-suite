@@ -1,0 +1,14 @@
+[package]
+name = "roblox-studio-rs"
+version = "2.7.0"
+edition = "2024"
+description = "Fast-start self-healing native Rust MCP gateway for robloxstudio-mcp v2.7.0 with background HTTP bridge warm-up and auto-restart"
+
+[dependencies]
+anyhow = "1"
+serde_json = "1"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+strip = true
