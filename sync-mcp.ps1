@@ -7,8 +7,9 @@ $ErrorActionPreference = "Continue"
 $repoRoot = Split-Path -Parent $MyInvocation.MyCommand.Path
 
 $mappings = @(
-    # --- 6 Rust MCPs ---
+    # --- 7 Rust MCPs ---
     @("C:\Tools\adapt-mcp-rs", "adapt-mcp-rs"),
+    @("C:\Tools\bimwright-mcp-proxy", "bimwright-mcp-proxy"),
     @("C:\Tools\blender-mcp-rs", "blender-mcp-rs"),
     @("C:\Tools\office-fast-mcp", "office-fast-mcp"),
     @("C:\Tools\reaper-mcp-rs", "reaper-mcp-rs"),
@@ -25,19 +26,19 @@ $mappings = @(
     @("C:\Tools\ETABS-mcp", "ETABS-mcp"),
     @("C:\Tools\etabs-mcp-david-mamani", "etabs-mcp-david-mamani"),
     @("C:\Tools\eta-mcp", "eta-mcp"),
-    @("C:\Users\Th28\.gemini\antigravity\scratch\eta-mcp", "eta-mcp-scratch"),
+    @("D:\MyApps\MCP_BIM_Dev\eta-mcp", "eta-mcp-scratch"),
     @("C:\Tools\maghonemi-blender-mcp", "maghonemi-blender-mcp"),
     @("C:\Tools\mcp-blender-agent", "mcp-blender-agent"),
     @("C:\Tools\MS-Procject-MCP", "MS-Procject-MCP"),
-    @("C:\Users\Th28\.gemini\antigravity\scratch\Office-Word-MCP-Server", "Office-Word-MCP-Server"),
+    @("D:\MyApps\MCP_BIM_Dev\Office-Word-MCP-Server", "Office-Word-MCP-Server"),
     @("C:\Tools\pdf2takeoff", "pdf2takeoff"),
     @("C:\Tools\ppt-mcp-local", "ppt-mcp-local"),
     @("C:\Tools\rea-mcp-local", "rea-mcp-local"),
     @("C:\Tools\reaper-mcp", "reaper-mcp"),
-    @("C:\Users\Th28\.gemini\antigravity\scratch\REVIT_MCP_study", "REVIT_MCP_study"),
-    @("C:\Users\Th28\.gemini\antigravity\scratch\RevitCortex", "RevitCortex"),
+    @("D:\MyApps\MCP_BIM_Dev\REVIT_MCP_study", "REVIT_MCP_study"),
+    @("D:\MyApps\MCP_BIM_Dev\RevitCortex", "RevitCortex"),
     @("C:\Tools\robloxstudio-mcp", "robloxstudio-mcp"),
-    @("C:\Users\Th28\.gemini\antigravity\scratch\rvt-mcp", "rvt-mcp"),
+    @("D:\MyApps\MCP_BIM_Dev\rvt-mcp", "rvt-mcp"),
     @("C:\Tools\windows-mcp-local", "windows-mcp-local")
 )
 

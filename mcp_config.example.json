@@ -50,9 +50,9 @@
                        "csi-mcp":  {
                                        "command":  "C:\\Tools\\csi-mcp\\publish\\CsiMcp.exe",
                                        "env":  {
-                                                   "DOTNET_gcServer":  "0",
+                                                   "DOTNET_CLI_TELEMETRY_OPTOUT":  "1",
                                                    "DOTNET_EnableDiagnostics":  "0",
-                                                   "DOTNET_CLI_TELEMETRY_OPTOUT":  "1"
+                                                   "DOTNET_gcServer":  "0"
                                                }
                                    },
                        "docling":  {
@@ -63,34 +63,43 @@
                                        "command":  "C:\\Tools\\docling-mcp-local\\.venv\\Scripts\\docling-mcp-server.exe"
                                    },
                        "dwg-mcp":  {
-                                       "command":  "C:\\Users\\Th28\\AppData\\Local\\Bimwright\\dwg-mcp\\server\\current\\dwg-mcp.exe",
-                                       "env":  {
-                                                   "DOTNET_gcServer":  "0",
-                                                   "DOTNET_EnableDiagnostics":  "0",
-                                                   "DOTNET_CLI_TELEMETRY_OPTOUT":  "1"
-                                               },
                                        "args":  [
+                                                    "C:\\Users\\Th28\\AppData\\Local\\Bimwright\\dwg-mcp\\server\\current\\dwg-mcp.exe",
                                                     "--log-level",
                                                     "warning"
-                                                ]
+                                                ],
+                                       "command":  "C:\\Tools\\bimwright-mcp-proxy\\bimwright-mcp-proxy.exe",
+                                       "env":  {
+                                                   "DOTNET_CLI_TELEMETRY_OPTOUT":  "1",
+                                                   "DOTNET_EnableDiagnostics":  "0",
+                                                   "DOTNET_gcServer":  "0"
+                                               }
                                    },
                        "eta-mcp":  {
                                        "command":  "C:\\Tools\\eta-mcp\\EtaMcp.exe",
                                        "disabled":  true,
                                        "env":  {
-                                                   "DOTNET_gcServer":  "0",
+                                                   "DOTNET_CLI_TELEMETRY_OPTOUT":  "1",
                                                    "DOTNET_EnableDiagnostics":  "0",
-                                                   "DOTNET_CLI_TELEMETRY_OPTOUT":  "1"
+                                                   "DOTNET_gcServer":  "0"
                                                }
                                    },
                        "excel":  {
                                      "command":  "C:\\Tools\\ExcelMcp\\v2.6.13\\mcp-excel.exe",
                                      "env":  {
-                                                 "DOTNET_gcServer":  "0",
+                                                 "DOTNET_CLI_TELEMETRY_OPTOUT":  "1",
                                                  "DOTNET_EnableDiagnostics":  "0",
-                                                 "DOTNET_CLI_TELEMETRY_OPTOUT":  "1"
+                                                 "DOTNET_gcServer":  "0"
                                              }
                                  },
+                       "graphify-lv":  {
+                                           "args":  [
+                                                        "-m",
+                                                        "graphify.serve",
+                                                        "D:\\6. LV\\graphify-out\\graph.json"
+                                                    ],
+                                           "command":  "C:\\Users\\Th28\\AppData\\Roaming\\uv\\tools\\graphifyy\\Scripts\\python.exe"
+                                       },
                        "msproject":  {
                                          "args":  [
                                                       "-m",
@@ -155,7 +164,8 @@
                                           "disabled":  true
                                       },
                        "roblox-studio":  {
-                                             "command":  "C:\\Tools\\roblox-studio-rs\\roblox-studio-mcp.exe"
+                                             "command":  "C:\\Tools\\roblox-studio-rs\\roblox-studio-mcp.exe",
+                                             "disabled":  true
                                          },
                        "rust-anything":  {
                                              "args":  [
@@ -170,17 +180,17 @@
                                                      }
                                          },
                        "rvt-mcp":  {
-                                       "command":  "C:\\Users\\Th28\\AppData\\Local\\Bimwright\\rvt-mcp\\server\\current\\rvt-mcp.exe",
-                                       "disabled":  true,
-                                       "env":  {
-                                                   "DOTNET_gcServer":  "0",
-                                                   "DOTNET_EnableDiagnostics":  "0",
-                                                   "DOTNET_CLI_TELEMETRY_OPTOUT":  "1"
-                                               },
                                        "args":  [
+                                                    "C:\\Users\\Th28\\AppData\\Local\\Bimwright\\rvt-mcp\\server\\current\\rvt-mcp.exe",
                                                     "--log-level",
                                                     "warning"
-                                                ]
+                                                ],
+                                       "command":  "C:\\Tools\\bimwright-mcp-proxy\\bimwright-mcp-proxy.exe",
+                                       "env":  {
+                                                   "DOTNET_CLI_TELEMETRY_OPTOUT":  "1",
+                                                   "DOTNET_EnableDiagnostics":  "0",
+                                                   "DOTNET_gcServer":  "0"
+                                               }
                                    },
                        "windows-mcp":  {
                                            "command":  "C:\\Tools\\windows-mcp-rs\\windows-mcp.exe",
