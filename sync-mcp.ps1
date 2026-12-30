@@ -7,7 +7,7 @@ $ErrorActionPreference = "Continue"
 $repoRoot = Split-Path -Parent $MyInvocation.MyCommand.Path
 
 $mappings = @(
-    # --- 7 Rust MCPs ---
+    # --- 7 Rust Native / Hybrid Gateways ---
     @("C:\Tools\adapt-mcp-rs", "adapt-mcp-rs"),
     @("C:\Tools\bimwright-mcp-proxy", "bimwright-mcp-proxy"),
     @("C:\Tools\blender-mcp-rs", "blender-mcp-rs"),
@@ -16,30 +16,19 @@ $mappings = @(
     @("C:\Tools\roblox-studio-rs", "roblox-studio-rs"),
     @("C:\Tools\windows-mcp-rs", "windows-mcp-rs"),
 
-    # --- 23 Python / C# / Node / BIM MCPs ---
+    # --- 5 Paired Lazy Workers (for Rust Hybrids) ---
     @("C:\Tools\adapt-mcp", "adapt-mcp"),
-    @("C:\Tools\Autocad-MCP", "Autocad-MCP"),
     @("C:\Tools\blender-mcp-local", "blender-mcp-local"),
-    @("C:\Tools\camofox-mcp-local", "camofox-mcp-local"),
-    @("C:\Tools\csi-mcp", "csi-mcp"),
-    @("C:\Tools\docx-mcp-local", "docx-mcp-local"),
-    @("C:\Tools\ETABS-mcp", "ETABS-mcp"),
-    @("C:\Tools\etabs-mcp-david-mamani", "etabs-mcp-david-mamani"),
-    @("C:\Tools\eta-mcp", "eta-mcp"),
-    @("D:\MyApps\MCP_BIM_Dev\eta-mcp", "eta-mcp-scratch"),
-    @("C:\Tools\maghonemi-blender-mcp", "maghonemi-blender-mcp"),
-    @("C:\Tools\mcp-blender-agent", "mcp-blender-agent"),
-    @("C:\Tools\MS-Procject-MCP", "MS-Procject-MCP"),
-    @("D:\MyApps\MCP_BIM_Dev\Office-Word-MCP-Server", "Office-Word-MCP-Server"),
-    @("C:\Tools\pdf2takeoff", "pdf2takeoff"),
-    @("C:\Tools\ppt-mcp-local", "ppt-mcp-local"),
-    @("C:\Tools\rea-mcp-local", "rea-mcp-local"),
     @("C:\Tools\reaper-mcp", "reaper-mcp"),
-    @("D:\MyApps\MCP_BIM_Dev\REVIT_MCP_study", "REVIT_MCP_study"),
-    @("D:\MyApps\MCP_BIM_Dev\RevitCortex", "RevitCortex"),
     @("C:\Tools\robloxstudio-mcp", "robloxstudio-mcp"),
-    @("D:\MyApps\MCP_BIM_Dev\rvt-mcp", "rvt-mcp"),
-    @("C:\Tools\windows-mcp-local", "windows-mcp-local")
+    @("C:\Tools\windows-mcp-local", "windows-mcp-local"),
+
+    # --- 5 Optimized Local Python / Node MCPs ---
+    @("C:\Tools\camofox-mcp-local", "camofox-mcp-local"),
+    @("C:\Tools\docx-mcp-local", "docx-mcp-local"),
+    @("C:\Tools\MS-Procject-MCP", "MS-Procject-MCP"),
+    @("C:\Tools\pdf2takeoff", "pdf2takeoff"),
+    @("C:\Tools\ppt-mcp-local", "ppt-mcp-local")
 )
 
 $xd = @(

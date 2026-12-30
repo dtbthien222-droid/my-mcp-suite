@@ -1,6 +1,0 @@
-{
-  "etabs_executable_path": "D:\\EtabsV23\\ETABS.exe",
-  "default_units": "kip_ft_F",
-  "auto_connect_on_startup": true,
-  "logging_level": "INFO"
-}

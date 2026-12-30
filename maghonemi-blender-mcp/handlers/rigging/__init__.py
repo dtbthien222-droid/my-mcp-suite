@@ -1,1 +1,0 @@
-# Rigging handlers module
